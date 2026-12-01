@@ -95,7 +95,7 @@ export default function RootLayout({
     '@type': ['Organization', 'ProfessionalService'],
     name: ARKA_BRAND.name,
     url: SITE_URL,
-    logo: `${SITE_URL}/icon.svg`,
+    logo: `${SITE_URL}/icon.png`,
     email: ARKA_BRAND.email,
     telephone: ARKA_BRAND.phoneE164,
     description: ARKA_BRAND.tagline,
