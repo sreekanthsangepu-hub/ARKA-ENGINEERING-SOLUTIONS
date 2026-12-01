@@ -161,7 +161,7 @@ export function NdaCadRfqForm({
       });
     } catch {
       setSubmitError(
-        'Network error submitting your RFQ. Email sreekanth@arkaengineeringsolutions.com or call +91 9030752525.'
+        'Network error submitting your RFQ. Email info@arkaengineeringsolutions.com or call +91 9030752525.'
       );
     }
   };
@@ -221,10 +221,10 @@ export function NdaCadRfqForm({
           <span>
             Direct escalation:{' '}
             <a
-              href="mailto:sreekanth@arkaengineeringsolutions.com"
+              href="mailto:info@arkaengineeringsolutions.com"
               className="text-white underline"
             >
-              sreekanth@arkaengineeringsolutions.com
+              info@arkaengineeringsolutions.com
             </a>{' '}
             · +91 9030752525
           </span>

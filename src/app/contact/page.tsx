@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import { ArrowRight, Clock, Globe2, Mail, Phone, ShieldCheck } from 'lucide-react';
+import { ArrowRight, Clock, Globe2, Mail, MapPin, Phone, ShieldCheck } from 'lucide-react';
 import { ARKA_BRAND, REGIONAL_DESKS } from '@/lib/arka-data';
 import { NdaCadRfqForm } from '@/components/forms/NdaCadRfqForm';
 
@@ -68,6 +68,16 @@ export default function ContactPage() {
                     <Clock className="mt-0.5 h-4 w-4 shrink-0 text-[#0F2942]" aria-hidden="true" />
                     <span>{ARKA_BRAND.shiftHours}</span>
                   </p>
+                  <div className="flex items-start gap-2.5 pt-1">
+                    <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-[#1D5BD6]" aria-hidden="true" />
+                    <address className="not-italic leading-relaxed text-[#475569]">
+                      {ARKA_BRAND.addressLines.map((line) => (
+                        <span key={line} className="block">
+                          {line}
+                        </span>
+                      ))}
+                    </address>
+                  </div>
                 </div>
               </div>
 

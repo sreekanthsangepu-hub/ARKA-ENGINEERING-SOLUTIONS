@@ -21,11 +21,11 @@ export function ArkaFooter() {
               <p className="font-semibold text-white">Business Head &amp; Managing Director</p>
               <p>
                 <a
-                  href="mailto:sreekanth@arkaengineeringsolutions.com"
+                  href="mailto:info@arkaengineeringsolutions.com"
                   className="inline-flex items-center gap-2 font-[family-name:var(--font-mono)] text-white underline-offset-4 hover:underline"
                 >
                   <Mail className="h-3.5 w-3.5 text-[#1D5BD6]" aria-hidden="true" />
-                  sreekanth@arkaengineeringsolutions.com
+                  info@arkaengineeringsolutions.com
                 </a>
               </p>
               <p>
@@ -37,6 +37,13 @@ export function ArkaFooter() {
                   +91 9030752525
                 </a>
               </p>
+              <address className="pt-1 not-italic leading-relaxed text-[#94A3B8]">
+                The District Building, 12th Floor, The District
+                <br />
+                Myscape Road, Financial District
+                <br />
+                Nanakramguda, Hyderabad, Telangana – 500032, India.
+              </address>
             </div>
           </div>
 

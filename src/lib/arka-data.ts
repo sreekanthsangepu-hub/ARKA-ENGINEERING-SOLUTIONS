@@ -2,10 +2,19 @@ export const ARKA_BRAND = {
   name: 'Arka Engineering Solutions',
   shortName: 'ARKA',
   leadershipRole: 'Business Head & Managing Director',
-  email: 'sreekanth@arkaengineeringsolutions.com',
+  email: 'info@arkaengineeringsolutions.com',
   phoneDisplay: '+91 9030752525',
   phoneE164: '+919030752525',
   indiaPhone: '+91 9030752525',
+  address:
+    'The District Building, 12th Floor, The District, Myscape Road, Financial District, Nanakramguda, Hyderabad, Telangana – 500032, India.',
+  addressLines: [
+    'The District Building',
+    '12th Floor, The District',
+    'Myscape Road, Financial District',
+    'Nanakramguda, Hyderabad',
+    'Telangana – 500032, India.',
+  ],
   tagline:
     'Mechanical Design, Native 3D CAD, GD&T Drawings & Ansys FEA/CFD Simulation Under Mutual NDA',
   responseSla: 'Instant NDA Receipt · < 24h Quote',
