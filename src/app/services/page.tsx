@@ -12,7 +12,7 @@ export const metadata: Metadata = {
 const SERVICE_GROUPS: readonly ServiceGroup[] = [
   'Design & Drafting',
   'Simulation & Conversion',
-  'Manufacturing & Fabrication',
+  'Manufacturing Support',
   'Automation & Teams',
 ];
 

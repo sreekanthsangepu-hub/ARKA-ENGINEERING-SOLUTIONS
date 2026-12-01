@@ -28,15 +28,15 @@ import { CadBlueprintGrid } from '@/components/visuals/CadBlueprintGrid';
 import { NdaCadRfqForm } from '@/components/forms/NdaCadRfqForm';
 
 export const metadata: Metadata = {
-  title: 'Arka Engineering Solutions | Mechanical Design, CAD Outsourcing & FEA',
+  title: 'Arka Engineering Solutions | Mechanical Design & CAD Outsourcing',
   description:
-    'Mechanical design, native 3D CAD modelling, 2D manufacturing drawings, sheet metal DXFs, and Ansys FEA/CFD simulation delivered in your templates under Mutual NDA.',
+    'Mechanical design & CAD outsourcing, native 3D CAD modelling, plastic & sheet metal engineering, GD&T manufacturing drawings, and Ansys FEA/CFD simulation under Mutual NDA.',
 };
 
 const SERVICE_GROUPS: readonly ServiceGroup[] = [
   'Design & Drafting',
   'Simulation & Conversion',
-  'Manufacturing & Fabrication',
+  'Manufacturing Support',
   'Automation & Teams',
 ];
 
@@ -67,16 +67,16 @@ export default function HomePage() {
           <div className="grid gap-12 lg:grid-cols-12 lg:items-center">
             <div className="space-y-6 lg:col-span-7">
               <div className="inline-flex items-center gap-2.5 rounded-full border border-[#E2E8F0]/20 bg-[#11223A] px-4 py-1.5 font-[family-name:var(--font-mono)] text-[11px] font-medium tracking-wider text-[#93C5FD] uppercase">
-                <span>Native CAD · GD&amp;T · FEA/CFD · Manufacturing Drawings</span>
+                <span>B2B CAD Outsourcing · Native 3D CAD · Plastic &amp; Sheet Metal · FEA/CFD</span>
               </div>
 
               <h1 className="font-[family-name:var(--font-display)] text-4xl leading-[1.08] font-extrabold tracking-tight text-white sm:text-5xl lg:text-[54px]">
-                Mechanical Design &amp; CAD Engineering, Without the Overhead
+                Mechanical Design &amp; CAD Outsourcing, Without the Overhead
               </h1>
 
               <p className="max-w-2xl text-base leading-relaxed text-[#CBD5E1] sm:text-lg">
-                3D parametric assemblies, GD&amp;T production prints, sheet metal fabrication DXFs,
-                and Ansys simulation—delivered natively inside your{' '}
+                Outsource 3D parametric assemblies, plastic &amp; sheet metal designs, GD&amp;T
+                production drawings, and Ansys simulation—delivered natively inside your{' '}
                 <strong className="text-white">
                   SolidWorks, Inventor, Creo, NX, or AutoCAD
                 </strong>{' '}
@@ -86,7 +86,7 @@ export default function HomePage() {
               <ul className="space-y-2.5 text-sm text-[#E2E8F0]">
                 <li className="flex items-start gap-2.5">
                   <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#1D5BD6]" aria-hidden="true" />
-                  <span>Native 3D CAD modelling, 2D manufacturing prints &amp; BOMs in your PDM</span>
+                  <span>Dedicated CAD outsourcing pods for plastic, sheet metal &amp; mechanical assemblies</span>
                 </li>
                 <li className="flex items-start gap-2.5">
                   <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#1D5BD6]" aria-hidden="true" />
@@ -336,7 +336,7 @@ export default function HomePage() {
                 Four Engineering Pillars
               </p>
               <h2 className="mt-2 font-[family-name:var(--font-display)] text-3xl font-bold tracking-tight text-[#0F172A] sm:text-4xl">
-                Twelve Specialized CAD, FEA &amp; Fabrication Capabilities
+                Twelve Specialized CAD, Plastic &amp; Sheet Metal, and FEA Capabilities
               </h2>
             </div>
             <Link

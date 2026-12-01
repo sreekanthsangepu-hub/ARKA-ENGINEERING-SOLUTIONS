@@ -69,7 +69,7 @@ export function ArkaFooter() {
                 </li>
                 <li>
                   <Link href="/services/sheet-metal-fabrication-dxf" className="hover:text-white">
-                    Sheet Metal &amp; Fabrication
+                    Plastic &amp; Sheet Metal Design
                   </Link>
                 </li>
                 <li>

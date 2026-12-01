@@ -15,7 +15,7 @@ export const ARKA_BRAND = {
 export type ServiceGroup =
   | 'Design & Drafting'
   | 'Simulation & Conversion'
-  | 'Manufacturing & Fabrication'
+  | 'Manufacturing Support'
   | 'Automation & Teams';
 
 export interface ArkaServiceSpec {
@@ -62,20 +62,6 @@ export const ARKA_SERVICES: readonly ArkaServiceSpec[] = [
     imageSrc: '/images/hero-gearbox-cad.jpg',
   },
   {
-    slug: 'machine-spm-design',
-    title: 'Machine & Equipment Design',
-    group: 'Design & Drafting',
-    shortDesc: 'Special-purpose machines (SPMs), conveyors, fixtures, gearboxes, and industrial drives.',
-    summary:
-      'End-to-end mechanical architecture for Special Purpose Machines, assembly stations, pneumatic/servo fixtures, and multi-axis industrial equipment ready for US and European floors.',
-    inputs: ['Takt time & throughput targets', 'URS / Process brief', 'Plant floor footprint & safety envelope'],
-    deliverables: ['Parametric SPM 3D machine model', 'Pneumatic & actuator sizing pack', 'Machined & off-the-shelf BOM', 'EU 2023/1230 guarding check'],
-    standards: ['EU Machinery Regulation 2023/1230', 'ANSI / OSHA', 'ISO 12100'],
-    turnaround: '1–3 Weeks',
-    startingAnchor: 'Scoped Milestone SOW',
-    imageSrc: '/images/sheet-metal-spm.jpg',
-  },
-  {
     slug: 'product-design-dfm',
     title: 'Product Design & Development',
     group: 'Design & Drafting',
@@ -88,6 +74,20 @@ export const ARKA_SERVICES: readonly ArkaServiceSpec[] = [
     turnaround: '1–2 Weeks',
     startingAnchor: 'Fixed Scope Upon Review',
     imageSrc: '/images/cnc-prototype-part.jpg',
+  },
+  {
+    slug: 'machine-spm-design',
+    title: 'Machine & Equipment Design',
+    group: 'Design & Drafting',
+    shortDesc: 'Special-purpose machines (SPMs), conveyors, fixtures, gearboxes, and industrial drives.',
+    summary:
+      'End-to-end mechanical architecture for Special Purpose Machines, assembly stations, pneumatic/servo fixtures, and multi-axis industrial equipment ready for US and European floors.',
+    inputs: ['Takt time & throughput targets', 'URS / Process brief', 'Plant floor footprint & safety envelope'],
+    deliverables: ['Parametric SPM 3D machine model', 'Pneumatic & actuator sizing pack', 'Machined & off-the-shelf BOM', 'EU 2023/1230 guarding check'],
+    standards: ['EU Machinery Regulation 2023/1230', 'ANSI / OSHA', 'ISO 12100'],
+    turnaround: '1–3 Weeks',
+    startingAnchor: 'Scoped Milestone SOW',
+    imageSrc: '/images/sheet-metal-spm.jpg',
   },
   {
     slug: 'medical-equipment-design',
@@ -133,25 +133,25 @@ export const ARKA_SERVICES: readonly ArkaServiceSpec[] = [
   },
   {
     slug: 'sheet-metal-fabrication-dxf',
-    title: 'Sheet Metal & Fabrication',
-    group: 'Manufacturing & Fabrication',
-    shortDesc: 'Flat patterns, laser-ready DXFs, weldments, cut lists, and BOM-complete packages.',
+    title: 'Plastic & Sheet Metal Design',
+    group: 'Manufacturing Support',
+    shortDesc: 'Injection-molded plastic enclosures, draft/rib DFM, K-factor sheet metal & flat DXFs.',
     summary:
-      'Shop-floor ready NEMA/IP cabinets, stainless washdown frames, and brackets engineered with your press-brake K-factors, corner reliefs, and self-fixturing tab-and-slot geometry.',
-    inputs: ['3D enclosure concept or STEP', 'Shop bend radius & V-die chart', 'Laser/turret punch constraints'],
-    deliverables: ['1:1 Clean Laser DXF pack', 'Formed & flat-pattern 2D prints', 'Weldment cut-lists & PEM BOM'],
-    standards: ['DIN 6935', 'AWS D1.1 / D1.3', 'ISO 13920'],
+      'Production-ready molded plastic housings (draft angles, ribs, snap-fits, parting lines) and precision sheet metal assemblies engineered with shop-calibrated K-factors, corner reliefs, and 1:1 flat patterns.',
+    inputs: ['3D enclosure concept or STEP', 'Target resin / mold-flow or V-die chart', 'DFM & tooling constraints'],
+    deliverables: ['Draft-verified plastic & sheet metal 3D CAD', '1:1 flat-pattern DXFs & mold DFM notes', 'Enclosure BOM & fastener schedules'],
+    standards: ['DIN 6935', 'ISO 2768', 'ISO 13920'],
     turnaround: '24–48 Hours',
-    startingAnchor: 'Batch or Hourly Cap',
+    startingAnchor: 'Fixed Scope or Hourly Cap',
     imageSrc: '/images/sheet-metal-spm.jpg',
   },
   {
     slug: 'structural-steel-detailing',
     title: 'Structural Steel Detailing',
-    group: 'Manufacturing & Fabrication',
+    group: 'Manufacturing Support',
     shortDesc: 'Shop and erection drawings for platforms, frames, supports, and plant steel.',
     summary:
-      'Fabrication detailing for industrial equipment skids, lifting lugs, access platforms, and heavy weldments complete with gusset plates, bolt schedules, and erection GA drawings.',
+      'Detailing for industrial equipment skids, lifting lugs, access platforms, and heavy weldments complete with gusset plates, bolt schedules, and erection GA drawings.',
     inputs: ['Equipment footprint & dead/live loads', 'Structural brief or redlines', 'AISC or EN steel profile spec'],
     deliverables: ['Shop assembly & single-part sheets', 'NC1 / DXF beam & plate files', 'Material take-off (MTO) & bolt list'],
     standards: ['AISC', 'EN 1090 / Eurocode 3', 'AWS D1.1'],
@@ -162,7 +162,7 @@ export const ARKA_SERVICES: readonly ArkaServiceSpec[] = [
   {
     slug: 'rapid-prototyping',
     title: '3D Printing & Prototyping',
-    group: 'Manufacturing & Fabrication',
+    group: 'Manufacturing Support',
     shortDesc: 'Functional prototypes, fixtures, 5-axis CNC trials, and USA/EU partner coordination.',
     summary:
       'Move smoothly from verified CAD to physical test articles—coordinating CNC machining, FDM/resin printing, sheet-metal trials, and CMM inspection with vetted regional partners.',
@@ -360,16 +360,16 @@ export const WORK_CASE_STUDIES = [
     id: 'cs-05',
     slug: 'stainless-food-processing-hopper-dxf',
     title: 'Batch Sheet-Metal Flat Patterns for Washdown Skids',
-    sector: 'Precision Sheet Metal & Enclosures',
+    sector: 'Plastic, Sheet Metal & Enclosures',
     region: 'United Kingdom',
     cadPlatform: 'Solid Edge',
     standard: 'BS 8888',
     inputFormat: 'Concept STEP models (140+ sheet parts)',
     deliverables: '1:1 Laser DXFs + K-factor bend prints + TIG weldment schedules',
     outcomeMetric: '99.6% first-pass laser fit · 48h batch delivery',
-    summary: 'Standardized bend allowances and tab-and-slot self-fixturing across 140 stainless panels for a UK fabricator.',
+    summary: 'Standardized bend allowances and tab-and-slot self-fixturing across 140 stainless panels for a UK enclosure OEM.',
     imageSrc: '/images/sheet-metal-spm.jpg',
-    imageAlt: 'Precision formed stainless steel sheet-metal enclosure and fabrication assembly',
+    imageAlt: 'Precision formed stainless steel sheet-metal enclosure and plastic assembly',
   },
   {
     id: 'cs-06',
@@ -394,7 +394,7 @@ export const INDUSTRY_SECTORS = [
   { name: 'Textile & Process Machinery', count: 'ISO 12100 · EU 2023/1230', focus: 'High-speed spindles, roller assemblies, frame weldments' },
   { name: 'Industrial Machinery & Presses', count: 'ASME BPVC · FEA', focus: 'Heavy hydraulic presses, fixtures, SPM stations' },
   { name: 'Medical & Laboratory Equipment', count: 'ISO 13485 · DFM/DFA', focus: 'Cleanroom housings, carts, diagnostic enclosures' },
-  { name: 'Sheet Metal & Steel Fabrication', count: 'DIN 6935 · BS 8888', focus: 'K-factor flat DXFs, NEMA/IP cabinets, plant steel' },
+  { name: 'Plastic, Sheet Metal & Steel', count: 'DIN 6935 · BS 8888', focus: 'Molded enclosures, K-factor flat DXFs, plant steel' },
   { name: 'Agricultural Equipment', count: 'EN 1090 · AWS D1.1', focus: 'Heavy weldments, hydraulic linkages, structural skids' },
   { name: 'Pumps, Valves & Fluid Handling', count: 'Ansys CFD · ASME', focus: 'Impeller flow paths, pressure housings, cavitation checks' },
 ] as const;
