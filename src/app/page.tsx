@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import { ArrowRight, Check, CheckCircle2, Globe2, Layers, ShieldCheck } from 'lucide-react';
+import { ArrowRight, Check, CheckCircle2, Globe2, ShieldCheck } from 'lucide-react';
 import {
   ARKA_BRAND,
   ARKA_SERVICES,
@@ -36,7 +36,7 @@ const OUTCOMES = [
 export default function HomePage() {
   return (
     <>
-      {/* 1. HERO SECTION — 19s Live-Action Engineering MP4 + Deep Petrol Teal Palette */}
+      {/* 1. HERO SECTION — 19s Live-Action Hardware & Manufacturing MP4 */}
       <section className="relative overflow-hidden border-b-4 border-[#BDFF00] bg-[#002833] text-white">
         <video
           autoPlay
@@ -51,19 +51,14 @@ export default function HomePage() {
           <source src="/videos/arka-hero.mp4" type="video/mp4" />
         </video>
 
-        {/* Smooth petrol-teal gradient scrim */}
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute inset-0 bg-gradient-to-r from-[#00242E]/95 via-[#003442]/80 to-[#003442]/35"
+          className="pointer-events-none absolute inset-0 bg-gradient-to-r from-[#00242E]/95 via-[#003442]/82 to-[#003442]/35"
         />
 
         <div className="relative mx-auto max-w-7xl px-4 py-20 sm:px-6 sm:py-24 lg:px-8 lg:py-28">
-          <div className="max-w-3xl space-y-6">
-            <p className="inline-block border border-[#BDFF00]/50 bg-[#00242E]/85 px-3 py-1 font-[family-name:var(--font-mono)] text-xs font-semibold tracking-[0.14em] text-[#BDFF00] uppercase">
-              ARKA ENGINEERING SOLUTIONS · HYDERABAD, INDIA
-            </p>
-
-            <h1 className="font-[family-name:var(--font-display)] text-4xl leading-[1.1] font-semibold tracking-tight text-white sm:text-5xl lg:text-[54px]">
+          <div className="max-w-3xl space-y-5">
+            <h1 className="font-[family-name:var(--font-display)] text-4xl leading-[1.08] font-semibold tracking-[-0.025em] text-white sm:text-5xl lg:text-[54px]">
               Plastic Product Design &amp; Development.
             </h1>
 
@@ -72,81 +67,69 @@ export default function HomePage() {
             </p>
 
             <p className="max-w-2xl text-base leading-[1.75] text-[#E2E8F0] sm:text-lg">
-              Focused on plastic component design, injection moulding design for manufacturability
-              (DFM), and manufacturing-ready CAD documentation in{' '}
-              <strong className="font-semibold text-white">SolidWorks</strong> and{' '}
+              Hyderabad-based engineering studio focused on plastic component design, injection
+              moulding design for manufacturability (DFM), and manufacturing-ready CAD documentation
+              in <strong className="font-semibold text-white">SolidWorks</strong> and{' '}
               <strong className="font-semibold text-white">Siemens NX</strong>.
             </p>
 
-            <div className="flex flex-wrap items-center gap-4 pt-2">
+            <div className="flex flex-wrap items-center gap-4 pt-3">
               <Link
                 href="/rfq"
-                className="inline-flex min-h-[48px] items-center gap-2 bg-[#BDFF00] px-6 text-sm font-bold text-[#000000] transition-colors hover:bg-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#BDFF00]"
+                className="inline-flex min-h-[48px] items-center gap-2 bg-[#BDFF00] px-6 text-sm font-bold text-[#000000] transition-[transform,background-color] duration-150 [transition-timing-function:var(--ease-out)] hover:bg-white active:scale-[0.98] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#BDFF00]"
               >
                 <span>Request Quotation</span>
                 <ArrowRight className="h-4 w-4" aria-hidden="true" />
               </Link>
               <Link
                 href="/services"
-                className="inline-flex min-h-[48px] items-center gap-2 border-2 border-white bg-[#00242E]/70 px-6 text-sm font-semibold text-white transition-colors hover:border-[#00E5FF] hover:text-[#00E5FF]"
+                className="inline-flex min-h-[48px] items-center gap-2 border-2 border-white bg-[#00242E]/70 px-6 text-sm font-semibold text-white transition-[transform,border-color,color] duration-150 [transition-timing-function:var(--ease-out)] hover:border-[#00E5FF] hover:text-[#00E5FF] active:scale-[0.98]"
               >
                 <span>Explore Core Services</span>
               </Link>
             </div>
 
-            <div className="flex flex-wrap items-center gap-x-6 gap-y-2 pt-3 font-[family-name:var(--font-mono)] text-xs text-[#CBD5E1]">
-              <span>India · USA · United Kingdom · UAE</span>
-              <span className="text-[#BDFF00]">|</span>
-              <span>SolidWorks &amp; Siemens NX</span>
-              <span className="text-[#BDFF00]">|</span>
-              <span>Mutual NDA Protected</span>
-            </div>
+            <p className="pt-2 text-xs font-medium tracking-wide text-[#CBD5E1]">
+              India · USA · United Kingdom · UAE &nbsp;|&nbsp; SolidWorks &amp; Siemens NX
+              &nbsp;|&nbsp; Mutual NDA Protected
+            </p>
           </div>
         </div>
       </section>
 
-      {/* 2. ABOUT US & PRACTICAL OUTCOMES */}
-      <section className="border-b-2 border-[#0F172A] bg-white py-16 sm:py-20">
+      {/* 2. ABOUT US & PRACTICAL OUTCOMES (Editorial Split — No Redundant Card Boxes) */}
+      <section className="border-b-2 border-[#0F172A] bg-white py-16 sm:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="grid gap-12 lg:grid-cols-12 lg:items-start">
             <div className="space-y-5 lg:col-span-6">
-              <p className="font-[family-name:var(--font-mono)] text-xs font-bold tracking-[0.16em] text-[#003442] uppercase">
-                About Us
-              </p>
-              <h2 className="font-[family-name:var(--font-display)] text-3xl leading-[1.18] font-semibold tracking-tight text-[#0F172A] sm:text-4xl">
+              <h2 className="font-[family-name:var(--font-display)] text-3xl leading-[1.15] font-semibold tracking-[-0.02em] text-[#0F172A] sm:text-4xl">
                 Practical plastic component engineering from concept to manufacturing.
               </h2>
-              <p className="text-base leading-[1.8] text-[#334155]">
+              <p className="max-w-[65ch] text-base leading-[1.8] text-[#334155]">
                 <strong className="font-semibold text-[#0F172A]">ARKA ENGINEERING SOLUTIONS</strong>{' '}
                 is an engineering design and product development company based in Hyderabad, India,
                 focused on plastic component design and injection moulding design for
                 manufacturability (DFM).
               </p>
-              <p className="text-base leading-[1.8] text-[#334155]">
+              <p className="max-w-[65ch] text-base leading-[1.8] text-[#334155]">
                 We support product manufacturers, engineering companies and injection moulding
                 businesses with reliable CAD design services, engineering modifications and
-                manufacturing-ready documentation. Our objective is to help customers improve
-                product design quality, reduce design iterations and accelerate product development
-                through practical engineering solutions.
+                manufacturing-ready documentation—helping you improve design quality, reduce
+                iterations and accelerate product development.
               </p>
             </div>
 
-            <div className="space-y-6 lg:col-span-6">
+            <div className="divide-y divide-[#E2E8F0] border-t border-b border-[#0F172A] lg:col-span-6">
               {OUTCOMES.map((item) => (
-                <div
-                  key={item.title}
-                  className="border-2 border-[#0F172A] bg-[#F8FAFC] p-6 transition-colors hover:border-[#003442]"
-                >
-                  <div className="flex items-start gap-3.5">
-                    <span className="mt-0.5 inline-flex h-7 w-7 shrink-0 items-center justify-center bg-[#003442] text-[#BDFF00]">
-                      <Check className="h-4 w-4 stroke-[3]" aria-hidden="true" />
-                    </span>
-                    <div>
-                      <h3 className="font-[family-name:var(--font-display)] text-xl font-semibold text-[#0F172A]">
-                        {item.title}
-                      </h3>
-                      <p className="mt-1.5 text-sm leading-[1.7] text-[#334155]">{item.desc}</p>
-                    </div>
+                <div key={item.title} className="flex items-start gap-4 py-6">
+                  <span className="mt-1 inline-flex h-7 w-7 shrink-0 items-center justify-center bg-[#003442] text-[#BDFF00]">
+                    <Check className="h-4 w-4 stroke-[3]" aria-hidden="true" />
+                  </span>
+                  <div>
+                    <h3 className="font-[family-name:var(--font-display)] text-xl font-semibold text-[#0F172A]">
+                      {item.title}
+                    </h3>
+                    <p className="mt-1.5 text-sm leading-[1.7] text-[#334155]">{item.desc}</p>
                   </div>
                 </div>
               ))}
@@ -156,20 +139,15 @@ export default function HomePage() {
       </section>
 
       {/* 3. OUR CORE SERVICES & SOFTWARE (Deep Petrol Teal #003442 Band) */}
-      <section className="border-b-2 border-[#0F172A] bg-[#003442] py-16 text-white sm:py-20">
+      <section className="border-b-2 border-[#0F172A] bg-[#003442] py-16 text-white sm:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="flex flex-wrap items-end justify-between gap-6">
-            <div>
-              <p className="font-[family-name:var(--font-mono)] text-xs font-semibold tracking-[0.16em] text-[#BDFF00] uppercase">
-                Our Core Services
-              </p>
-              <h2 className="mt-2 font-[family-name:var(--font-display)] text-3xl font-semibold tracking-tight text-white sm:text-4xl">
-                Focused Plastic Design, DFM &amp; CAD Documentation.
-              </h2>
-            </div>
+            <h2 className="max-w-2xl font-[family-name:var(--font-display)] text-3xl font-semibold tracking-[-0.02em] text-white sm:text-4xl">
+              Focused Plastic Design, DFM &amp; CAD Documentation.
+            </h2>
             <Link
               href="/services"
-              className="inline-flex min-h-[44px] items-center gap-2 border-2 border-white px-5 text-sm font-semibold text-white transition-colors hover:border-[#BDFF00] hover:text-[#BDFF00]"
+              className="inline-flex min-h-[44px] items-center gap-2 border-2 border-white px-5 text-sm font-semibold text-white transition-[transform,border-color,color] duration-150 [transition-timing-function:var(--ease-out)] hover:border-[#BDFF00] hover:text-[#BDFF00] active:scale-[0.98]"
             >
               <span>View All Service Details</span>
               <ArrowRight className="h-4 w-4" aria-hidden="true" />
@@ -190,21 +168,15 @@ export default function HomePage() {
                 >
                   <div>
                     <div className="flex items-center justify-between gap-3">
-                      <span
-                        className={`inline-block px-2.5 py-1 font-[family-name:var(--font-mono)] text-[11px] font-bold uppercase ${accentBg}`}
-                      >
-                        0{idx + 1} · Core Service
-                      </span>
+                      <h3 className="font-[family-name:var(--font-display)] text-2xl font-semibold text-white">
+                        {service.title}
+                      </h3>
                       <span className="font-[family-name:var(--font-mono)] text-xs text-[#CBD5E1]">
-                        SolidWorks · Siemens NX
+                        SolidWorks · NX
                       </span>
                     </div>
 
-                    <h3
-                      className={`mt-4 border-b-2 pb-3 font-[family-name:var(--font-display)] text-2xl font-semibold text-white ${accentBorder}`}
-                    >
-                      {service.title}
-                    </h3>
+                    <div className={`mt-3 h-0.5 w-full ${isLime ? 'bg-[#BDFF00]' : 'bg-[#00E5FF]'}`} />
 
                     <p className="mt-4 text-sm leading-[1.7] text-[#E2E8F0]">
                       {service.shortDesc}
@@ -226,7 +198,7 @@ export default function HomePage() {
                   <div className="mt-7 pt-4">
                     <Link
                       href={`/services/${service.slug}`}
-                      className={`flex min-h-[44px] w-full items-center justify-center gap-2 px-4 text-sm font-bold transition-colors ${accentBg} hover:bg-white`}
+                      className={`flex min-h-[44px] w-full items-center justify-center gap-2 px-4 text-sm font-bold transition-[transform,background-color] duration-150 [transition-timing-function:var(--ease-out)] active:scale-[0.98] ${accentBg} hover:bg-white`}
                     >
                       <span>Explore {service.title}</span>
                       <ArrowRight className="h-4 w-4" aria-hidden="true" />
@@ -239,21 +211,16 @@ export default function HomePage() {
 
           {/* Engineering Software Strip */}
           <div className="mt-14 border-t border-white/15 pt-10">
-            <div>
-              <p className="font-[family-name:var(--font-mono)] text-xs font-semibold tracking-[0.16em] text-[#00E5FF] uppercase">
-                Engineering Software
-              </p>
-              <h3 className="mt-1 font-[family-name:var(--font-display)] text-2xl font-semibold text-white">
-                Native CAD Delivery in SolidWorks &amp; Siemens NX
-              </h3>
-            </div>
+            <h3 className="font-[family-name:var(--font-display)] text-2xl font-semibold text-white">
+              Native CAD Delivery in SolidWorks &amp; Siemens NX
+            </h3>
 
             <div className="mt-6 grid gap-6 md:grid-cols-2">
               {CAD_PLATFORMS.map((sw) => (
                 <Link
                   key={sw.slug}
                   href={`/software/${sw.slug}`}
-                  className="group flex flex-col justify-between border-2 border-white/25 bg-[#002029] p-6 transition-colors hover:border-[#BDFF00]"
+                  className="group flex flex-col justify-between border-2 border-white/25 bg-[#002029] p-6 transition-[transform,border-color] duration-150 [transition-timing-function:var(--ease-out)] hover:border-[#BDFF00] active:scale-[0.99]"
                 >
                   <div>
                     <div className="flex items-center justify-between gap-2">
@@ -266,9 +233,9 @@ export default function HomePage() {
                     </div>
                     <p className="mt-2.5 text-sm leading-[1.7] text-[#CBD5E1]">{sw.summary}</p>
                   </div>
-                  <div className="mt-4 inline-flex items-center gap-2 font-[family-name:var(--font-mono)] text-xs font-semibold text-[#00E5FF]">
+                  <div className="mt-4 inline-flex items-center gap-2 text-xs font-semibold text-[#00E5FF]">
                     <span>View {sw.name} Capabilities</span>
-                    <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
+                    <ArrowRight className="h-3.5 w-3.5 transition-transform duration-150 group-hover:translate-x-1" aria-hidden="true" />
                   </div>
                 </Link>
               ))}
@@ -277,25 +244,17 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 4. WHY ARKA? & ENGAGEMENT MODELS */}
-      <section className="border-b-2 border-[#0F172A] bg-white py-16 sm:py-20">
+      {/* 4. WHY ARKA? & ENGAGEMENT MODELS (Varied Editorial Layout) */}
+      <section className="border-b-2 border-[#0F172A] bg-white py-16 sm:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="max-w-2xl">
-            <p className="font-[family-name:var(--font-mono)] text-xs font-bold tracking-[0.16em] text-[#003442] uppercase">
-              Why ARKA?
-            </p>
-            <h2 className="mt-2 font-[family-name:var(--font-display)] text-3xl font-semibold tracking-tight text-[#0F172A] sm:text-4xl">
-              Built Around Practical Plastic Engineering &amp; Tooling Feasibility.
-            </h2>
-          </div>
+          <h2 className="max-w-2xl font-[family-name:var(--font-display)] text-3xl font-semibold tracking-[-0.02em] text-[#0F172A] sm:text-4xl">
+            Why Engineering &amp; Moulding Teams Work With ARKA.
+          </h2>
 
-          <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-            {TRUST_PILLARS.map((pillar, index) => (
-              <div key={pillar.title} className="border-2 border-[#0F172A] bg-white p-6">
-                <p className="font-[family-name:var(--font-mono)] text-xs font-bold text-[#003442]">
-                  0{index + 1}
-                </p>
-                <h3 className="mt-2 font-[family-name:var(--font-display)] text-lg font-semibold text-[#0F172A]">
+          <div className="mt-10 grid gap-x-10 gap-y-8 sm:grid-cols-2 lg:grid-cols-3">
+            {TRUST_PILLARS.map((pillar) => (
+              <div key={pillar.title} className="border-t-2 border-[#003442] pt-4">
+                <h3 className="font-[family-name:var(--font-display)] text-lg font-semibold text-[#0F172A]">
                   {pillar.title}
                 </h3>
                 <p className="mt-2 text-sm leading-[1.7] text-[#334155]">{pillar.desc}</p>
@@ -306,39 +265,31 @@ export default function HomePage() {
           {/* Engagement Models */}
           <div className="mt-16 border-t-2 border-[#0F172A] pt-14">
             <div className="flex flex-wrap items-end justify-between gap-6">
-              <div className="max-w-2xl">
-                <p className="font-[family-name:var(--font-mono)] text-xs font-bold tracking-[0.16em] text-[#003442] uppercase">
-                  Our Engagement Models
-                </p>
-                <h2 className="mt-2 font-[family-name:var(--font-display)] text-3xl font-semibold tracking-tight text-[#0F172A] sm:text-4xl">
-                  Flexible Support From Paid Pilots to Long-Term Partnerships.
-                </h2>
-              </div>
+              <h2 className="max-w-2xl font-[family-name:var(--font-display)] text-3xl font-semibold tracking-[-0.02em] text-[#0F172A] sm:text-4xl">
+                Flexible Engagement Models.
+              </h2>
               <Link
                 href="/rfq"
-                className="inline-flex min-h-[44px] items-center gap-2 bg-[#000000] px-6 text-sm font-semibold text-white transition-colors hover:bg-[#003442]"
+                className="inline-flex min-h-[44px] items-center gap-2 bg-[#000000] px-6 text-sm font-semibold text-white transition-[transform,background-color] duration-150 [transition-timing-function:var(--ease-out)] hover:bg-[#003442] active:scale-[0.98]"
               >
                 <span>Request Quotation</span>
                 <ArrowRight className="h-4 w-4" aria-hidden="true" />
               </Link>
             </div>
 
-            <div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-5">
+            <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
               {ENGAGEMENT_MODELS.map((model) => (
                 <div
                   key={model.id}
-                  className="flex flex-col justify-between border-2 border-[#0F172A] bg-[#F8FAFC] p-5"
+                  className="flex flex-col justify-between border border-[#CBD5E1] bg-[#F8FAFC] p-5"
                 >
                   <div>
-                    <p className="font-[family-name:var(--font-mono)] text-[11px] font-bold text-[#003442] uppercase">
-                      {model.sla}
-                    </p>
-                    <h3 className="mt-2 font-[family-name:var(--font-display)] text-base font-semibold text-[#0F172A]">
+                    <h3 className="font-[family-name:var(--font-display)] text-base font-semibold text-[#0F172A]">
                       {model.title}
                     </h3>
                     <p className="mt-2 text-xs leading-[1.65] text-[#334155]">{model.desc}</p>
                   </div>
-                  <p className="mt-4 border-t border-[#CBD5E1] pt-3 font-[family-name:var(--font-mono)] text-[11px] font-semibold text-[#003442]">
+                  <p className="mt-4 border-t border-[#E2E8F0] pt-3 text-xs font-semibold text-[#003442]">
                     {model.pricing}
                   </p>
                 </div>
@@ -349,43 +300,36 @@ export default function HomePage() {
       </section>
 
       {/* 5. INDUSTRIES & TARGET MARKETS + COMMITMENT */}
-      <section className="bg-[#F1F5F9] py-16 sm:py-20">
+      <section className="bg-[#F1F5F9] py-16 sm:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="grid gap-12 lg:grid-cols-12">
             <div className="space-y-6 lg:col-span-7">
-              <div>
-                <p className="font-[family-name:var(--font-mono)] text-xs font-bold tracking-[0.16em] text-[#003442] uppercase">
-                  Industries We Aim to Support
-                </p>
-                <h2 className="mt-2 font-[family-name:var(--font-display)] text-3xl font-semibold tracking-tight text-[#0F172A]">
-                  Designed for Product Manufacturers &amp; Injection Moulders.
-                </h2>
-              </div>
+              <h2 className="font-[family-name:var(--font-display)] text-3xl font-semibold tracking-[-0.02em] text-[#0F172A]">
+                Industries We Support.
+              </h2>
 
-              <div className="grid gap-4 sm:grid-cols-2">
+              <div className="divide-y divide-[#CBD5E1] border-t border-b border-[#0F172A] bg-white">
                 {INDUSTRY_SECTORS.map((sector) => (
-                  <div key={sector.name} className="border-2 border-[#0F172A] bg-white p-5">
-                    <div className="flex items-center gap-2 font-[family-name:var(--font-mono)] text-[11px] font-bold text-[#003442] uppercase">
-                      <Layers className="h-3.5 w-3.5" aria-hidden="true" />
-                      <span>{sector.count}</span>
-                    </div>
-                    <h3 className="mt-2 font-[family-name:var(--font-display)] text-base font-semibold text-[#0F172A]">
+                  <div
+                    key={sector.name}
+                    className="flex flex-col justify-between gap-1 px-5 py-4 sm:flex-row sm:items-center sm:gap-6"
+                  >
+                    <h3 className="font-[family-name:var(--font-display)] text-base font-semibold text-[#0F172A]">
                       {sector.name}
                     </h3>
-                    <p className="mt-1.5 text-xs leading-[1.6] text-[#334155]">{sector.focus}</p>
+                    <p className="text-xs leading-[1.6] text-[#475569] sm:text-right">
+                      {sector.focus}
+                    </p>
                   </div>
                 ))}
               </div>
             </div>
 
             <div className="space-y-6 lg:col-span-5">
-              <div>
-                <p className="flex items-center gap-2 font-[family-name:var(--font-mono)] text-xs font-bold tracking-[0.16em] text-[#003442] uppercase">
-                  <Globe2 className="h-4 w-4" aria-hidden="true" />
-                  <span>Our Target Markets</span>
-                </p>
-                <h2 className="mt-2 font-[family-name:var(--font-display)] text-3xl font-semibold tracking-tight text-[#0F172A]">
-                  India · USA · United Kingdom · UAE
+              <div className="flex items-center gap-2.5">
+                <Globe2 className="h-5 w-5 text-[#003442]" aria-hidden="true" />
+                <h2 className="font-[family-name:var(--font-display)] text-3xl font-semibold tracking-[-0.02em] text-[#0F172A]">
+                  India · USA · UK · UAE
                 </h2>
               </div>
 
@@ -394,7 +338,7 @@ export default function HomePage() {
                   <Link
                     key={market.name}
                     href={market.href}
-                    className="group flex items-center justify-between border-2 border-[#0F172A] bg-white px-5 py-4 transition-colors hover:bg-[#003442] hover:text-white"
+                    className="group flex items-center justify-between border border-[#0F172A] bg-white px-5 py-3.5 transition-[transform,background-color,color] duration-150 [transition-timing-function:var(--ease-out)] hover:bg-[#003442] hover:text-white active:scale-[0.99]"
                   >
                     <div>
                       <p className="font-[family-name:var(--font-display)] text-base font-semibold">
@@ -405,7 +349,7 @@ export default function HomePage() {
                       </p>
                     </div>
                     <ArrowRight
-                      className="h-4 w-4 shrink-0 text-[#003442] group-hover:text-[#BDFF00]"
+                      className="h-4 w-4 shrink-0 text-[#003442] transition-transform duration-150 group-hover:translate-x-1 group-hover:text-[#BDFF00]"
                       aria-hidden="true"
                     />
                   </Link>
@@ -413,7 +357,7 @@ export default function HomePage() {
               </div>
 
               <div className="border-2 border-[#003442] bg-[#003442] p-6 text-white">
-                <p className="flex items-center gap-2 font-[family-name:var(--font-mono)] text-xs font-bold text-[#BDFF00] uppercase">
+                <p className="flex items-center gap-2 text-xs font-bold tracking-wider text-[#BDFF00] uppercase">
                   <ShieldCheck className="h-4 w-4" aria-hidden="true" />
                   <span>Our Commitment</span>
                 </p>
@@ -427,7 +371,7 @@ export default function HomePage() {
                 <div className="mt-5">
                   <Link
                     href="/rfq"
-                    className="inline-flex min-h-[44px] w-full items-center justify-center gap-2 bg-[#BDFF00] px-5 text-sm font-bold text-[#000000] transition-colors hover:bg-white"
+                    className="inline-flex min-h-[44px] w-full items-center justify-center gap-2 bg-[#BDFF00] px-5 text-sm font-bold text-[#000000] transition-[transform,background-color] duration-150 [transition-timing-function:var(--ease-out)] hover:bg-white active:scale-[0.98]"
                   >
                     <span>Request Quotation</span>
                     <ArrowRight className="h-4 w-4" aria-hidden="true" />

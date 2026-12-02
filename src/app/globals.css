@@ -7,26 +7,17 @@
 }
 
 :root {
-  --graphite: #0b192c;
-  --slate: #11223a;
-  --indigo: #0f2942;
-  --copper: #1d5bd6;
-  --copper-hover: #1648ad;
+  --teal: #003442;
+  --teal-deep: #00242e;
+  --lime: #bdff00;
+  --cyan: #00e5ff;
   --bg: #ffffff;
-  --bg-2: #f6f8fb;
-  --bg-3: #eef1f6;
-  --ink: #0F172A;
-  --muted: #4b5563;
-  --line: #e2e8f0;
-  --line-2: #c9d1de;
-}
-
-.bp-grid {
-  background-color: #0b192c;
-  background-image:
-    linear-gradient(to right, rgba(221, 226, 234, 0.06) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(221, 226, 234, 0.06) 1px, transparent 1px);
-  background-size: 48px 48px;
+  --bg-2: #f8fafc;
+  --bg-3: #f1f5f9;
+  --ink: #0f172a;
+  --muted: #475569;
+  --line: #cbd5e1;
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
 }
 
 html {
@@ -44,4 +35,32 @@ body {
   color: var(--ink);
   font-family: var(--font-sans), system-ui, sans-serif;
   overflow-x: hidden;
+  caret-color: var(--teal);
+}
+
+::selection {
+  background-color: var(--lime);
+  color: #000000;
+}
+
+@keyframes arka-dropdown-in {
+  from {
+    opacity: 0;
+    transform: translateY(-4px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.arka-dropdown-panel {
+  transform-origin: top left;
+  animation: arka-dropdown-in 160ms var(--ease-out) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .arka-dropdown-panel {
+    animation: none;
+  }
 }

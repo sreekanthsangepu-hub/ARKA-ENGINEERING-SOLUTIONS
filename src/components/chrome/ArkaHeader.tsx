@@ -99,7 +99,7 @@ export function ArkaHeader() {
               <div
                 role="menu"
                 aria-label="Global Target Markets"
-                className="absolute top-full left-0 z-50 w-72 pt-1.5"
+                className="arka-dropdown-panel absolute top-full left-0 z-50 w-72 pt-1.5"
               >
                 <div className="border-2 border-[#003442] bg-white p-1.5 shadow-lg">
                   {GLOBAL_REGIONS.map((region) => (
@@ -130,7 +130,7 @@ export function ArkaHeader() {
         <div className="flex items-center gap-2">
           <Link
             href="/rfq"
-            className="hidden min-h-[44px] items-center justify-center bg-[#000000] px-5 text-sm font-semibold text-white transition-colors hover:bg-[#003442] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#003442] sm:inline-flex"
+            className="hidden min-h-[44px] items-center justify-center bg-[#000000] px-5 text-sm font-semibold text-white transition-[transform,background-color] duration-150 [transition-timing-function:var(--ease-out)] hover:bg-[#003442] active:scale-[0.98] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#003442] sm:inline-flex"
           >
             Request Quotation
           </Link>
