@@ -5,7 +5,7 @@ import { ARKA_BRAND } from '@/lib/arka-data';
 
 export function ArkaFooter() {
   return (
-    <footer className="border-t-4 border-[#BDFF00] bg-[#003442] text-white">
+    <footer className="border-t border-[#1E293B] bg-[#0A192F] text-white">
       <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8">
         <div className="grid gap-10 lg:grid-cols-12">
           {/* Brand & Contact */}
@@ -17,26 +17,26 @@ export function ArkaFooter() {
               documentation.
             </p>
             <div className="space-y-2 pt-1 text-xs">
-              <p className="font-semibold text-[#BDFF00]">{ARKA_BRAND.legalName}</p>
+              <p className="font-semibold text-[#93C5FD]">{ARKA_BRAND.legalName}</p>
               <p>
                 <a
                   href={`mailto:${ARKA_BRAND.email}`}
                   className="inline-flex items-center gap-2 font-[family-name:var(--font-mono)] text-white underline-offset-4 hover:underline"
                 >
-                  <Mail className="h-3.5 w-3.5 text-[#BDFF00]" aria-hidden="true" />
+                  <Mail className="h-3.5 w-3.5 text-[#60A5FA]" aria-hidden="true" />
                   {ARKA_BRAND.email}
                 </a>
               </p>
               <p>
                 <a
                   href={`tel:${ARKA_BRAND.phoneE164}`}
-                  className="inline-flex items-center gap-2 font-[family-name:var(--font-mono)] text-white hover:text-[#BDFF00]"
+                  className="inline-flex items-center gap-2 font-[family-name:var(--font-mono)] text-white hover:text-[#93C5FD]"
                 >
-                  <Phone className="h-3.5 w-3.5 text-[#BDFF00]" aria-hidden="true" />
+                  <Phone className="h-3.5 w-3.5 text-[#60A5FA]" aria-hidden="true" />
                   {ARKA_BRAND.phoneDisplay}
                 </a>
               </p>
-              <address className="pt-1 not-italic leading-relaxed text-[#CBD5E1]">
+              <address className="pt-1 not-italic leading-relaxed text-[#94A3B8]">
                 The District Building, 12th Floor, The District
                 <br />
                 Myscape Road, Financial District
@@ -47,7 +47,7 @@ export function ArkaFooter() {
             <div className="flex flex-wrap gap-3 pt-1">
               <Link
                 href="/rfq"
-                className="inline-flex min-h-[42px] items-center justify-center bg-[#BDFF00] px-5 text-xs font-bold text-[#000000] transition-colors hover:bg-white"
+                className="inline-flex min-h-[42px] items-center justify-center rounded-md bg-[#1D5BD6] px-5 text-xs font-semibold text-white transition-colors hover:bg-[#1648AD]"
               >
                 Request Quotation
               </Link>
@@ -57,7 +57,7 @@ export function ArkaFooter() {
           {/* Link Columns */}
           <div className="grid grid-cols-2 gap-8 sm:grid-cols-4 lg:col-span-8">
             <div className="space-y-3">
-              <h3 className="font-[family-name:var(--font-mono)] text-xs font-semibold uppercase tracking-wider text-[#BDFF00]">
+              <h3 className="font-[family-name:var(--font-mono)] text-xs font-semibold uppercase tracking-wider text-[#93C5FD]">
                 Core Services
               </h3>
               <ul className="space-y-2 text-xs text-[#CBD5E1]">
@@ -85,7 +85,7 @@ export function ArkaFooter() {
             </div>
 
             <div className="space-y-3">
-              <h3 className="font-[family-name:var(--font-mono)] text-xs font-semibold uppercase tracking-wider text-[#BDFF00]">
+              <h3 className="font-[family-name:var(--font-mono)] text-xs font-semibold uppercase tracking-wider text-[#93C5FD]">
                 Software &amp; Markets
               </h3>
               <ul className="space-y-2 text-xs text-[#CBD5E1]">
@@ -118,7 +118,7 @@ export function ArkaFooter() {
             </div>
 
             <div className="space-y-3">
-              <h3 className="font-[family-name:var(--font-mono)] text-xs font-semibold uppercase tracking-wider text-[#BDFF00]">
+              <h3 className="font-[family-name:var(--font-mono)] text-xs font-semibold uppercase tracking-wider text-[#93C5FD]">
                 Standards
               </h3>
               <ul className="space-y-2 font-[family-name:var(--font-mono)] text-[11px] text-[#CBD5E1]">
@@ -130,7 +130,7 @@ export function ArkaFooter() {
             </div>
 
             <div className="space-y-3">
-              <h3 className="font-[family-name:var(--font-mono)] text-xs font-semibold uppercase tracking-wider text-[#BDFF00]">
+              <h3 className="font-[family-name:var(--font-mono)] text-xs font-semibold uppercase tracking-wider text-[#93C5FD]">
                 Legal &amp; Policies
               </h3>
               <ul className="space-y-2 text-xs text-[#CBD5E1]">
@@ -164,12 +164,12 @@ export function ArkaFooter() {
           </div>
         </div>
 
-        <div className="mt-12 flex flex-col items-start justify-between gap-4 border-t border-white/15 pt-8 text-xs text-[#CBD5E1] sm:flex-row sm:items-center">
+        <div className="mt-12 flex flex-col items-start justify-between gap-4 border-t border-white/15 pt-8 text-xs text-[#94A3B8] sm:flex-row sm:items-center">
           <div className="space-y-1">
             <p>© {new Date().getFullYear()} {ARKA_BRAND.legalName}. All rights reserved.</p>
-            <p className="text-[11px] text-[#94A3B8]">{ARKA_BRAND.engagementNote}</p>
+            <p className="text-[11px] text-[#64748B]">{ARKA_BRAND.engagementNote}</p>
           </div>
-          <p className="inline-flex shrink-0 items-center gap-2 font-[family-name:var(--font-mono)] text-[11px] text-[#BDFF00]">
+          <p className="inline-flex shrink-0 items-center gap-2 font-[family-name:var(--font-mono)] text-[11px] text-[#93C5FD]">
             <ShieldCheck className="h-3.5 w-3.5" aria-hidden="true" />
             <span>Hyderabad, Telangana, India · Mutual NDA Protected</span>
           </p>

@@ -19,16 +19,16 @@ const SERVICE_GROUPS: readonly ServiceGroup[] = [
 export default function ServicesIndexPage() {
   return (
     <>
-      <section className="border-b-4 border-[#BDFF00] bg-[#003442] pt-14 pb-16 text-white sm:pt-20">
+      <section className="border-b border-[#1E293B] bg-[#0A192F] pt-14 pb-16 text-white sm:pt-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl space-y-4">
-            <p className="font-[family-name:var(--font-mono)] text-xs font-semibold tracking-[0.16em] text-[#BDFF00] uppercase">
+            <p className="font-[family-name:var(--font-mono)] text-xs font-semibold tracking-[0.16em] text-[#93C5FD] uppercase">
               Core Capabilities · SolidWorks &amp; Siemens NX
             </p>
-            <h1 className="font-[family-name:var(--font-display)] text-4xl font-semibold tracking-tight text-white sm:text-5xl">
+            <h1 className="font-[family-name:var(--font-display)] text-4xl font-bold tracking-tight text-white sm:text-5xl">
               Plastic Product Design, DFM &amp; Engineering Documentation
             </h1>
-            <p className="text-base leading-relaxed text-[#E2E8F0]">
+            <p className="text-base leading-relaxed text-[#CBD5E1]">
               Practical plastic component engineering and injection moulding DFM support from
               concept to manufacturing. Project-specific capabilities and deliverables are
               confirmed before engagement.
