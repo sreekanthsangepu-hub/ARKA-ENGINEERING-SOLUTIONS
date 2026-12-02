@@ -50,8 +50,8 @@ export function ArkaHeader() {
   }, []);
 
   return (
-    <header className="sticky top-0 z-50 border-b-2 border-[#003442] bg-white">
-      <div className="mx-auto flex h-[76px] max-w-7xl items-center justify-between gap-4 px-4 sm:px-6 lg:px-8">
+    <header className="sticky top-0 z-50 border-b border-[#003442] bg-white">
+      <div className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-4 px-4 sm:px-6 lg:px-8">
         <Link
           href="/"
           aria-label="Arka Engineering Solutions — Home"
@@ -130,7 +130,7 @@ export function ArkaHeader() {
         <div className="flex items-center gap-2">
           <Link
             href="/rfq"
-            className="hidden min-h-[44px] items-center justify-center bg-[#000000] px-5 text-sm font-semibold text-white transition-[transform,background-color] duration-150 [transition-timing-function:var(--ease-out)] hover:bg-[#003442] active:scale-[0.98] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#003442] sm:inline-flex"
+            className="hidden min-h-[40px] items-center justify-center bg-[#000000] px-4 text-xs font-semibold text-white transition-[transform,background-color] duration-150 [transition-timing-function:var(--ease-out)] hover:bg-[#003442] active:scale-[0.98] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#003442] sm:inline-flex"
           >
             Request Quotation
           </Link>
