@@ -83,7 +83,7 @@ export default function HomePage() {
                 href="/rfq"
                 className="inline-flex min-h-[48px] items-center gap-2 bg-[#BDFF00] px-6 text-sm font-bold text-[#000000] transition-colors hover:bg-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#BDFF00]"
               >
-                <span>Request a DFM / CAD Review</span>
+                <span>Request Quotation</span>
                 <ArrowRight className="h-4 w-4" aria-hidden="true" />
               </Link>
               <Link

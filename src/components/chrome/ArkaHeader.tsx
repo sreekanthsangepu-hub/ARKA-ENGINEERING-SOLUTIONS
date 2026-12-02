@@ -133,7 +133,7 @@ export function ArkaHeader() {
               href="/rfq"
               className="hidden min-h-[44px] items-center justify-center bg-[#000000] px-5 text-sm font-semibold text-white transition-colors hover:bg-[#003442] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#003442] sm:inline-flex"
             >
-              Request DFM Review
+              Request Quotation
             </Link>
 
             <button
@@ -220,7 +220,7 @@ export function ArkaHeader() {
                 onClick={() => setMobileOpen(false)}
                 className="mt-2 inline-flex min-h-[44px] items-center justify-center bg-[#000000] px-5 text-sm font-semibold text-white hover:bg-[#003442]"
               >
-                Request DFM Review
+                Request Quotation
               </Link>
             </div>
           </nav>

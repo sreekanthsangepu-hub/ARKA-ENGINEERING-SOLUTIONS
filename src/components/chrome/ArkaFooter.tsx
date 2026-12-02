@@ -49,7 +49,7 @@ export function ArkaFooter() {
                 href="/rfq"
                 className="inline-flex min-h-[42px] items-center justify-center bg-[#BDFF00] px-5 text-xs font-bold text-[#000000] transition-colors hover:bg-white"
               >
-                Request DFM / CAD Review
+                Request Quotation
               </Link>
             </div>
           </div>
