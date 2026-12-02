@@ -165,25 +165,25 @@ export function NdaCadRfqForm({
     return (
       <div
         role="status"
-        className="rounded-md border border-[#1E293B] bg-[#0A192F] p-6 text-white shadow-sm sm:p-8"
+        className="border-2 border-[#BDFF00] bg-[#003442] p-6 text-white shadow-xl sm:p-8"
       >
         <div className="flex items-start gap-3">
-          <CheckCircle2 className="mt-0.5 h-6 w-6 shrink-0 text-[#60A5FA]" aria-hidden="true" />
+          <CheckCircle2 className="mt-0.5 h-6 w-6 shrink-0 text-[#BDFF00]" aria-hidden="true" />
           <div className="space-y-3">
-            <p className="font-[family-name:var(--font-mono)] text-xs uppercase tracking-wider text-[#93C5FD]">
+            <p className="font-[family-name:var(--font-mono)] text-xs uppercase tracking-wider text-[#BDFF00]">
               Mutual NDA Logged &amp; Quotation Request Received
             </p>
-            <h3 className="font-[family-name:var(--font-display)] text-2xl font-bold text-white">
+            <h3 className="font-[family-name:var(--font-display)] text-2xl font-semibold text-white">
               Engineering Desk Confirmation
             </h3>
-            <p className="text-sm leading-relaxed text-[#CBD5E1]">
+            <p className="text-sm leading-relaxed text-[#E2E8F0]">
               Our engineering desk will review your project scope and respond with an itemized
               quotation and deliverable confirmation.
             </p>
           </div>
         </div>
 
-        <dl className="mt-6 grid gap-4 rounded-md border border-white/15 bg-[#0F2744] p-5 sm:grid-cols-2">
+        <dl className="mt-6 grid gap-4 border border-white/20 bg-[#002631] p-5 sm:grid-cols-2">
           <div>
             <dt className="font-[family-name:var(--font-mono)] text-[11px] uppercase text-[#94A3B8]">
               RFQ Reference ID
@@ -239,20 +239,20 @@ export function NdaCadRfqForm({
     <form
       onSubmit={handleSubmit(onSubmit)}
       noValidate
-      className="space-y-6 rounded-md border border-[#E2E8F0] bg-white p-6 text-[#0F172A] shadow-xs sm:p-8"
+      className="space-y-6 border-2 border-[#0F172A] bg-white p-6 text-[#0F172A] sm:p-8"
     >
-      <div className="flex flex-wrap items-center justify-between gap-3 border-b border-[#E2E8F0] pb-4">
+      <div className="flex flex-wrap items-center justify-between gap-3 border-b-2 border-[#0F172A] pb-4">
         <div>
-          <p className="inline-flex items-center gap-1.5 font-[family-name:var(--font-mono)] text-[11px] font-semibold uppercase tracking-wider text-[#1D5BD6]">
-            <Lock className="h-3.5 w-3.5 text-[#1D5BD6]" aria-hidden="true" />
+          <p className="inline-flex items-center gap-1.5 font-[family-name:var(--font-mono)] text-[11px] font-semibold uppercase tracking-wider text-[#003442]">
+            <Lock className="h-3.5 w-3.5 text-[#003442]" aria-hidden="true" />
             NDA-Protected Quotation Desk
           </p>
-          <h3 className="mt-1 font-[family-name:var(--font-display)] text-xl font-bold text-[#0A192F] sm:text-2xl">
+          <h3 className="mt-1 font-[family-name:var(--font-display)] text-xl font-semibold text-[#0F172A] sm:text-2xl">
             Request an Itemized Quotation
           </h3>
         </div>
-        <span className="inline-flex items-center gap-1.5 rounded-md bg-[#0A192F] px-3 py-1 font-[family-name:var(--font-mono)] text-[11px] font-medium text-[#93C5FD]">
-          <ShieldCheck className="h-3.5 w-3.5 text-[#60A5FA]" aria-hidden="true" />
+        <span className="inline-flex items-center gap-1.5 bg-[#003442] px-3 py-1 font-[family-name:var(--font-mono)] text-[11px] font-semibold text-[#BDFF00]">
+          <ShieldCheck className="h-3.5 w-3.5 text-[#BDFF00]" aria-hidden="true" />
           Mutual NDA
         </span>
       </div>
@@ -459,16 +459,16 @@ export function NdaCadRfqForm({
       />
 
       {/* Mutual NDA Gate + Optional GDPR Marketing Consent */}
-      <div className="space-y-3 rounded-md border border-[#E2E8F0] bg-[#F8FAFC] p-4">
+      <div className="space-y-3 border-2 border-[#003442] bg-[#F8FAFC] p-4">
         <label className="flex cursor-pointer items-start gap-3">
           <input
             type="checkbox"
             {...register('ndaAccepted')}
-            className="mt-1 h-5 w-5 shrink-0 accent-[#1D5BD6]"
+            className="mt-1 h-5 w-5 shrink-0 accent-[#003442]"
           />
           <span className="text-xs leading-relaxed text-[#0F172A]">
-            <strong className="inline-flex items-center gap-1 text-[#0A192F]">
-              <FileCheck2 className="h-3.5 w-3.5 text-[#1D5BD6]" aria-hidden="true" />
+            <strong className="inline-flex items-center gap-1 text-[#003442]">
+              <FileCheck2 className="h-3.5 w-3.5 text-[#003442]" aria-hidden="true" />
               Mutual NDA Acceptance (Required):
             </strong>{' '}
             I confirm Arka Engineering Solutions maintains strict non-disclosure over all uploaded
@@ -503,7 +503,7 @@ export function NdaCadRfqForm({
       <button
         type="submit"
         disabled={isSubmitting}
-        className="inline-flex min-h-[48px] w-full cursor-pointer items-center justify-center gap-2 rounded-md bg-[#1D5BD6] px-6 text-sm font-semibold text-white shadow-sm transition-colors hover:bg-[#1648AD] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0A192F] disabled:cursor-not-allowed disabled:opacity-60"
+        className="inline-flex min-h-[48px] w-full cursor-pointer items-center justify-center gap-2 bg-[#000000] px-6 text-sm font-bold text-white transition-colors hover:bg-[#003442] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#003442] disabled:cursor-not-allowed disabled:opacity-60"
       >
         {isSubmitting ? (
           <>

@@ -13,10 +13,10 @@ export const metadata: Metadata = {
 export default function WorkPortfolioPage() {
   return (
     <>
-      <section className="border-b border-[#1E293B] bg-[#0A192F] pt-14 pb-16 text-white sm:pt-20">
+      <section className="border-b-4 border-[#BDFF00] bg-[#003442] pt-14 pb-16 text-white sm:pt-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl space-y-4">
-            <p className="font-[family-name:var(--font-mono)] text-xs font-semibold tracking-[0.16em] text-[#93C5FD] uppercase">
+            <p className="font-[family-name:var(--font-mono)] text-xs font-semibold tracking-[0.16em] text-[#BDFF00] uppercase">
               Clearly Identified Demonstration Projects
             </p>
             <h1 className="font-[family-name:var(--font-display)] text-4xl font-bold tracking-tight text-white sm:text-5xl">
