@@ -102,10 +102,10 @@ export function CadDropzone({
         }}
         onDragLeave={() => setIsDragging(false)}
         onDrop={handleDrop}
-        className={`rounded-xl border-2 border-dashed p-5 transition-colors ${
+        className={` border-2 border-dashed p-5 transition-colors ${
           isDragging
-            ? 'border-[#0F2942] bg-[#0F2942]/5'
-            : 'border-[#E2E8F0] bg-[#F6F8FB] hover:border-[#0F2942]/60'
+            ? 'border-[#003442] bg-[#003442]/5'
+            : 'border-[#CBD5E1] bg-[#F8FAFC] hover:border-[#003442]/60'
         }`}
       >
         <input
@@ -124,7 +124,7 @@ export function CadDropzone({
 
         <div className="flex flex-col items-start justify-between gap-4 sm:flex-row sm:items-center">
           <div className="flex items-start gap-3">
-            <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-lg bg-[#0B192C] text-[#1D5BD6]">
+            <div className="flex h-11 w-11 shrink-0 items-center justify-center  bg-[#003442] text-[#003442]">
               <UploadCloud className="h-5 w-5" aria-hidden="true" />
             </div>
             <div>
@@ -141,7 +141,7 @@ export function CadDropzone({
             type="button"
             disabled={disabled}
             onClick={() => inputRef.current?.click()}
-            className="inline-flex min-h-[44px] shrink-0 cursor-pointer items-center justify-center rounded-lg border border-[#0F2942] bg-white px-4 text-xs font-semibold text-[#0F2942] transition-colors hover:bg-[#0F2942] hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0F2942] disabled:cursor-not-allowed disabled:opacity-50"
+            className="inline-flex min-h-[44px] shrink-0 cursor-pointer items-center justify-center  border border-[#003442] bg-white px-4 text-xs font-semibold text-[#003442] transition-colors hover:bg-[#003442] hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#003442] disabled:cursor-not-allowed disabled:opacity-50"
           >
             Select CAD Files
           </button>
@@ -159,10 +159,10 @@ export function CadDropzone({
           {files.map((file, idx) => (
             <li
               key={`${file.filename}-${file.byteSize}-${idx}`}
-              className="flex items-center justify-between gap-3 rounded-lg border border-[#E2E8F0] bg-white px-3.5 py-2"
+              className="flex items-center justify-between gap-3  border border-[#CBD5E1] bg-white px-3.5 py-2"
             >
               <div className="flex min-w-0 items-center gap-2.5">
-                <FileCode2 className="h-4 w-4 shrink-0 text-[#0F2942]" aria-hidden="true" />
+                <FileCode2 className="h-4 w-4 shrink-0 text-[#003442]" aria-hidden="true" />
                 <div className="min-w-0">
                   <p className="truncate text-xs font-semibold text-[#0F172A]">{file.filename}</p>
                   <p className="inline-flex items-center gap-1.5 font-[family-name:var(--font-mono)] text-[10px] text-[#475569]">
@@ -180,7 +180,7 @@ export function CadDropzone({
                 type="button"
                 onClick={() => handleRemove(idx)}
                 aria-label={`Remove ${file.filename}`}
-                className="inline-flex h-11 w-11 shrink-0 cursor-pointer items-center justify-center rounded-lg text-[#475569] transition-colors hover:bg-[#F6F8FB] hover:text-red-600 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0F2942]"
+                className="inline-flex h-11 w-11 shrink-0 cursor-pointer items-center justify-center  text-[#475569] transition-colors hover:bg-[#F8FAFC] hover:text-red-600 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#003442]"
               >
                 <X className="h-4 w-4" aria-hidden="true" />
               </button>

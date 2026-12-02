@@ -9,10 +9,10 @@ export const metadata: Metadata = {
 
 export default function PrivacyPage() {
   return (
-    <div className="bg-[#F6F8FB] py-14 sm:py-20">
+    <div className="bg-[#F8FAFC] py-14 sm:py-20">
       <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
-        <div className="rounded-2xl border border-[#E2E8F0] bg-white p-8 shadow-sm sm:p-12">
-          <p className="font-[family-name:var(--font-mono)] text-xs font-bold tracking-[0.16em] text-[#1D5BD6] uppercase">
+        <div className=" border border-[#CBD5E1] bg-white p-8 shadow-sm sm:p-12">
+          <p className="font-[family-name:var(--font-mono)] text-xs font-bold tracking-[0.16em] text-[#003442] uppercase">
             Data Protection &amp; EU GDPR
           </p>
           <h1 className="mt-2 font-[family-name:var(--font-display)] text-3xl font-extrabold tracking-tight text-[#0F172A] sm:text-4xl">
@@ -24,7 +24,7 @@ export default function PrivacyPage() {
 
           <div className="mt-8 space-y-7 text-sm leading-relaxed text-[#0F172A]">
             <section className="space-y-2">
-              <h2 className="font-[family-name:var(--font-display)] text-xl font-bold text-[#0F2942]">
+              <h2 className="font-[family-name:var(--font-display)] text-xl font-bold text-[#003442]">
                 1. Information We Collect
               </h2>
               <p className="text-[#475569]">
@@ -36,7 +36,7 @@ export default function PrivacyPage() {
             </section>
 
             <section className="space-y-2">
-              <h2 className="font-[family-name:var(--font-display)] text-xl font-bold text-[#0F2942]">
+              <h2 className="font-[family-name:var(--font-display)] text-xl font-bold text-[#003442]">
                 2. Lawful Basis &amp; How We Use Data
               </h2>
               <p className="text-[#475569]">
@@ -48,7 +48,7 @@ export default function PrivacyPage() {
             </section>
 
             <section className="space-y-2">
-              <h2 className="font-[family-name:var(--font-display)] text-xl font-bold text-[#0F2942]">
+              <h2 className="font-[family-name:var(--font-display)] text-xl font-bold text-[#003442]">
                 3. European Union &amp; UK GDPR Rights
               </h2>
               <p className="text-[#475569]">
@@ -59,7 +59,7 @@ export default function PrivacyPage() {
             </section>
 
             <section className="space-y-2">
-              <h2 className="font-[family-name:var(--font-display)] text-xl font-bold text-[#0F2942]">
+              <h2 className="font-[family-name:var(--font-display)] text-xl font-bold text-[#003442]">
                 4. Retention &amp; Security Controls
               </h2>
               <p className="text-[#475569]">
@@ -69,17 +69,17 @@ export default function PrivacyPage() {
               </p>
             </section>
 
-            <section className="space-y-2 border-t border-[#E2E8F0] pt-6">
+            <section className="space-y-2 border-t border-[#CBD5E1] pt-6">
               <h2 className="font-[family-name:var(--font-display)] text-lg font-bold text-[#0F172A]">
                 Privacy &amp; GDPR Requests
               </h2>
               <p className="text-[#475569]">
                 To exercise access, correction, or deletion rights, email{' '}
-                <a href={`mailto:${ARKA_BRAND.email}`} className="font-semibold text-[#0F2942] underline">
+                <a href={`mailto:${ARKA_BRAND.email}`} className="font-semibold text-[#003442] underline">
                   {ARKA_BRAND.email}
                 </a>{' '}
                 or call{' '}
-                <a href={`tel:${ARKA_BRAND.phoneE164}`} className="font-semibold text-[#0F2942] underline">
+                <a href={`tel:${ARKA_BRAND.phoneE164}`} className="font-semibold text-[#003442] underline">
                   {ARKA_BRAND.phoneDisplay}
                 </a>
                 .

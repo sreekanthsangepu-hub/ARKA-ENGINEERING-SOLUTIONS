@@ -31,7 +31,7 @@ export function ArkaLogo({
         width={1342}
         height={569}
         priority
-        className={compact ? 'h-9 w-auto object-contain' : 'h-11 w-auto object-contain sm:h-12'}
+        className={compact ? 'h-8 w-auto object-contain' : 'h-9 w-auto object-contain sm:h-10'}
       />
     </span>
   );

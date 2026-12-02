@@ -41,11 +41,11 @@ export default async function SoftwareDetailPage({ params }: SoftwarePageProps) 
 
   return (
     <>
-      <section className="bg-[#0B192C] pt-14 pb-16 text-white sm:pt-20">
+      <section className="bg-[#003442] pt-14 pb-16 text-white sm:pt-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="grid gap-10 lg:grid-cols-12 lg:items-center">
             <div className="space-y-4 lg:col-span-7">
-              <p className="inline-flex items-center gap-2 font-[family-name:var(--font-mono)] text-xs font-semibold tracking-[0.16em] text-[#93C5FD] uppercase">
+              <p className="inline-flex items-center gap-2 font-[family-name:var(--font-mono)] text-xs font-semibold tracking-[0.16em] text-[#BDFF00] uppercase">
                 <Cpu className="h-4 w-4" aria-hidden="true" />
                 <span>{platform.vendor} · Native CAD Delivery</span>
               </p>
@@ -54,11 +54,11 @@ export default async function SoftwareDetailPage({ params }: SoftwarePageProps) 
               </h1>
               <p className="text-base leading-relaxed text-[#CBD5E1]">{platform.summary}</p>
               <div className="flex flex-wrap gap-3 pt-2 font-[family-name:var(--font-mono)] text-xs">
-                <span className="rounded-full border border-white/15 bg-[#11223A] px-4 py-1.5 text-[#93C5FD]">
+                <span className="rounded-full border border-white/15 bg-[#002631] px-4 py-1.5 text-[#BDFF00]">
                   {platform.nativeFormats}
                 </span>
-                <span className="inline-flex items-center gap-1.5 rounded-full border border-white/15 bg-[#11223A] px-4 py-1.5 text-[#CBD5E1]">
-                  <Database className="h-3.5 w-3.5 text-[#1D5BD6]" aria-hidden="true" />
+                <span className="inline-flex items-center gap-1.5 rounded-full border border-white/15 bg-[#002631] px-4 py-1.5 text-[#CBD5E1]">
+                  <Database className="h-3.5 w-3.5 text-[#003442]" aria-hidden="true" />
                   <span>{platform.pdmReady}</span>
                 </span>
               </div>
@@ -76,8 +76,8 @@ export default async function SoftwareDetailPage({ params }: SoftwarePageProps) 
                 href={`/software/${item.slug}`}
                 className={`inline-flex min-h-[44px] items-center rounded-full border px-4 text-xs font-semibold transition-colors ${
                   item.slug === platform.slug
-                    ? 'border-[#1D5BD6] bg-[#1D5BD6] text-white'
-                    : 'border-white/15 bg-[#11223A] text-white hover:border-[#1D5BD6]'
+                    ? 'border-[#003442] bg-[#003442] text-white'
+                    : 'border-white/15 bg-[#002631] text-white hover:border-[#003442]'
                 }`}
               >
                 {item.name}
@@ -91,7 +91,7 @@ export default async function SoftwareDetailPage({ params }: SoftwarePageProps) 
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="grid gap-10 lg:grid-cols-12">
             <div className="space-y-4 lg:col-span-5">
-              <p className="font-[family-name:var(--font-mono)] text-xs font-semibold tracking-[0.16em] text-[#1D5BD6] uppercase">
+              <p className="font-[family-name:var(--font-mono)] text-xs font-semibold tracking-[0.16em] text-[#003442] uppercase">
                 Platform Capabilities
               </p>
               <h2 className="font-[family-name:var(--font-display)] text-3xl font-bold text-[#0F172A]">
@@ -100,7 +100,7 @@ export default async function SoftwareDetailPage({ params }: SoftwarePageProps) 
               <ul className="space-y-3 pt-2 text-sm text-[#0F172A]">
                 {platform.capabilities.map((cap) => (
                   <li key={cap} className="flex items-start gap-2.5">
-                    <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#0F2942]" aria-hidden="true" />
+                    <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#003442]" aria-hidden="true" />
                     <span>{cap}</span>
                   </li>
                 ))}
@@ -108,7 +108,7 @@ export default async function SoftwareDetailPage({ params }: SoftwarePageProps) 
               <div className="pt-4">
                 <Link
                   href="/rfq"
-                  className="inline-flex min-h-[44px] items-center gap-2 rounded-full bg-[#1D5BD6] px-6 text-xs font-semibold text-white hover:bg-[#1648AD]"
+                  className="inline-flex min-h-[44px] items-center gap-2 rounded-full bg-[#003442] px-6 text-xs font-semibold text-white hover:bg-[#00242E]"
                 >
                   <span>Start a {platform.name} Pilot</span>
                   <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
@@ -120,9 +120,9 @@ export default async function SoftwareDetailPage({ params }: SoftwarePageProps) 
               {displayStudies.map((study) => (
                 <article
                   key={study.id}
-                  className="overflow-hidden rounded-2xl border border-[#E2E8F0] bg-[#F6F8FB]"
+                  className="overflow-hidden  border border-[#CBD5E1] bg-[#F8FAFC]"
                 >
-                  <div className="relative aspect-[3/2] w-full bg-[#0B192C]">
+                  <div className="relative aspect-[3/2] w-full bg-[#003442]">
                     <Image
                       src={study.imageSrc}
                       alt={study.imageAlt}
@@ -132,7 +132,7 @@ export default async function SoftwareDetailPage({ params }: SoftwarePageProps) 
                     />
                   </div>
                   <div className="p-5">
-                    <p className="font-[family-name:var(--font-mono)] text-[11px] font-semibold text-[#0F2942]">
+                    <p className="font-[family-name:var(--font-mono)] text-[11px] font-semibold text-[#003442]">
                       {study.cadPlatform} · {study.region}
                     </p>
                     <h3 className="mt-1.5 font-[family-name:var(--font-display)] text-base font-bold text-[#0F172A]">
@@ -147,7 +147,7 @@ export default async function SoftwareDetailPage({ params }: SoftwarePageProps) 
         </div>
       </section>
 
-      <section className="border-t border-[#E2E8F0] bg-[#F6F8FB] py-16">
+      <section className="border-t border-[#CBD5E1] bg-[#F8FAFC] py-16">
         <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
           <div className="mb-8 text-center">
             <h2 className="font-[family-name:var(--font-display)] text-3xl font-bold text-[#0F172A]">
