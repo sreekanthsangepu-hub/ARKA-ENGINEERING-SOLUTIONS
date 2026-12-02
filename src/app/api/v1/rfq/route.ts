@@ -13,6 +13,7 @@ import {
   persistRfqSubmission,
   setIdempotentRfq,
 } from '@/lib/rfq-repository';
+import { sendRfqNotifications } from '@/lib/email';
 
 export async function POST(req: NextRequest) {
   const idempotencyKey = req.headers.get('idempotency-key');
@@ -92,6 +93,9 @@ export async function POST(req: NextRequest) {
     ipHash: hashIp(ip),
   });
 
+  // 6. Send automated email notifications (Resend) when RESEND_API_KEY is configured
+  const emailResult = await sendRfqNotifications(record);
+
   const responseBody = {
     status: 'created',
     rfqId: record.rfqId,
@@ -101,6 +105,7 @@ export async function POST(req: NextRequest) {
     phoneE164: record.phoneE164,
     fileCount: data.files.length,
     outboxEvents: record.outboxEvents,
+    emailDispatched: emailResult.sent,
   };
 
   setIdempotentRfq(idempotencyKey, 201, responseBody);
