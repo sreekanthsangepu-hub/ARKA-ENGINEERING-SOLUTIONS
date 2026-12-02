@@ -136,7 +136,7 @@ export default function RootLayout({
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
         />
         <ArkaHeader />
-        <main>{children}</main>
+        <main className="pt-16">{children}</main>
         <ArkaFooter />
       </body>
     </html>

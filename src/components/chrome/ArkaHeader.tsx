@@ -50,7 +50,7 @@ export function ArkaHeader() {
   }, []);
 
   return (
-    <header className="sticky top-0 z-50 border-b border-[#003442] bg-white">
+    <header className="fixed inset-x-0 top-0 z-50 border-b border-[#003442] bg-white">
       <div className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-4 px-4 sm:px-6 lg:px-8">
         <Link
           href="/"
