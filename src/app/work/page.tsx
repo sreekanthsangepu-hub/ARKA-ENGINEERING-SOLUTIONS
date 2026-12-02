@@ -35,9 +35,9 @@ export default function WorkPortfolioPage() {
             {WORK_CASE_STUDIES.map((study) => (
               <article
                 key={study.id}
-                className="flex flex-col overflow-hidden rounded-2xl border border-[#E2E8F0] bg-[#F6F8FB]"
+                className="flex flex-col overflow-hidden  border border-[#CBD5E1] bg-[#F8FAFC]"
               >
-                <div className="relative aspect-[3/2] w-full bg-[#0B192C]">
+                <div className="relative aspect-[3/2] w-full bg-[#003442]">
                   <Image
                     src={study.imageSrc}
                     alt={study.imageAlt}
@@ -50,13 +50,13 @@ export default function WorkPortfolioPage() {
                   <div className="space-y-3">
                     <div className="flex flex-wrap items-center justify-between gap-2 font-[family-name:var(--font-mono)] text-[11px] text-[#475569]">
                       <span>{study.sector}</span>
-                      <span className="font-semibold text-[#0F2942]">{study.region}</span>
+                      <span className="font-semibold text-[#003442]">{study.region}</span>
                     </div>
                     <h2 className="font-[family-name:var(--font-display)] text-xl font-bold text-[#0F172A]">
                       {study.title}
                     </h2>
                     <p className="text-sm leading-relaxed text-[#475569]">{study.summary}</p>
-                    <div className="space-y-1.5 border-t border-[#E2E8F0] pt-3 text-xs text-[#0F172A]">
+                    <div className="space-y-1.5 border-t border-[#CBD5E1] pt-3 text-xs text-[#0F172A]">
                       <p>
                         <strong className="font-semibold">Inputs:</strong> {study.inputFormat}
                       </p>
@@ -66,9 +66,9 @@ export default function WorkPortfolioPage() {
                     </div>
                   </div>
 
-                  <div className="mt-4 flex items-center justify-between gap-2 border-t border-[#E2E8F0] pt-3">
-                    <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#0F2942]">
-                      <CheckCircle2 className="h-3.5 w-3.5 text-[#1D5BD6]" aria-hidden="true" />
+                  <div className="mt-4 flex items-center justify-between gap-2 border-t border-[#CBD5E1] pt-3">
+                    <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#003442]">
+                      <CheckCircle2 className="h-3.5 w-3.5 text-[#003442]" aria-hidden="true" />
                       <span>{study.outcomeMetric}</span>
                     </span>
                   </div>
@@ -79,7 +79,7 @@ export default function WorkPortfolioPage() {
         </div>
       </section>
 
-      <section className="border-t border-[#E2E8F0] bg-[#F6F8FB] py-16">
+      <section className="border-t border-[#CBD5E1] bg-[#F8FAFC] py-16">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="flex flex-wrap items-end justify-between gap-6">
             <div>
@@ -92,7 +92,7 @@ export default function WorkPortfolioPage() {
             </div>
             <Link
               href="/rfq"
-              className="inline-flex min-h-[44px] items-center gap-2 rounded-full bg-[#1D5BD6] px-6 text-sm font-semibold text-white hover:bg-[#1648AD]"
+              className="inline-flex min-h-[44px] items-center gap-2 rounded-full bg-[#003442] px-6 text-sm font-semibold text-white hover:bg-[#00242E]"
             >
               <span>Submit Your Scope Under NDA</span>
               <ArrowRight className="h-4 w-4" aria-hidden="true" />
@@ -101,8 +101,8 @@ export default function WorkPortfolioPage() {
 
           <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
             {INDUSTRY_SECTORS.map((sector) => (
-              <div key={sector.name} className="rounded-xl border border-[#E2E8F0] bg-white p-5">
-                <p className="font-[family-name:var(--font-mono)] text-[11px] font-semibold text-[#1D5BD6]">
+              <div key={sector.name} className=" border border-[#CBD5E1] bg-white p-5">
+                <p className="font-[family-name:var(--font-mono)] text-[11px] font-semibold text-[#003442]">
                   {sector.count}
                 </p>
                 <h3 className="mt-1 font-[family-name:var(--font-display)] text-base font-bold text-[#0F172A]">

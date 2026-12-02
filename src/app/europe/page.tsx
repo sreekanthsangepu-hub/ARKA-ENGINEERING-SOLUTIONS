@@ -18,11 +18,11 @@ export default function EuropeDeskPage() {
 
   return (
     <>
-      <section className="bg-[#0B192C] pt-14 pb-16 text-white sm:pt-20">
+      <section className="bg-[#003442] pt-14 pb-16 text-white sm:pt-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="grid gap-10 lg:grid-cols-12 lg:items-center">
             <div className="space-y-4 lg:col-span-7">
-              <p className="inline-flex items-center gap-2 font-[family-name:var(--font-mono)] text-xs font-semibold tracking-[0.16em] text-[#93C5FD] uppercase">
+              <p className="inline-flex items-center gap-2 font-[family-name:var(--font-mono)] text-xs font-semibold tracking-[0.16em] text-[#BDFF00] uppercase">
                 <Globe2 className="h-4 w-4" aria-hidden="true" />
                 <span>{REGIONAL_DESKS.europe.region} · Billed in {REGIONAL_DESKS.europe.currency}</span>
               </p>
@@ -36,16 +36,16 @@ export default function EuropeDeskPage() {
               </p>
 
               <div className="grid gap-3 pt-2 sm:grid-cols-2">
-                <div className="rounded-xl border border-white/10 bg-[#11223A] p-4">
-                  <p className="flex items-center gap-2 font-[family-name:var(--font-mono)] text-xs font-semibold text-[#93C5FD]">
+                <div className=" border border-white/10 bg-[#002631] p-4">
+                  <p className="flex items-center gap-2 font-[family-name:var(--font-mono)] text-xs font-semibold text-[#BDFF00]">
                     <Clock className="h-4 w-4" aria-hidden="true" />
                     <span>EUROPEAN TIMEZONE OVERLAP</span>
                   </p>
                   <p className="mt-1 text-xs text-[#CBD5E1]">{REGIONAL_DESKS.europe.overlapWindow}</p>
                 </div>
-                <div className="rounded-xl border border-white/10 bg-[#11223A] p-4">
+                <div className=" border border-white/10 bg-[#002631] p-4">
                   <p className="flex items-center gap-2 font-[family-name:var(--font-mono)] text-xs font-semibold text-white">
-                    <ShieldCheck className="h-4 w-4 text-[#1D5BD6]" aria-hidden="true" />
+                    <ShieldCheck className="h-4 w-4 text-[#003442]" aria-hidden="true" />
                     <span>EUROPEAN STANDARDS &amp; CE</span>
                   </p>
                   <p className="mt-1 text-xs text-[#CBD5E1]">{REGIONAL_DESKS.europe.standards}</p>
@@ -64,7 +64,7 @@ export default function EuropeDeskPage() {
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="grid gap-10 lg:grid-cols-12">
             <div className="space-y-4 lg:col-span-5">
-              <p className="font-[family-name:var(--font-mono)] text-xs font-semibold tracking-[0.16em] text-[#1D5BD6] uppercase">
+              <p className="font-[family-name:var(--font-mono)] text-xs font-semibold tracking-[0.16em] text-[#003442] uppercase">
                 Assigned European On-Ground Partners
               </p>
               <h2 className="font-[family-name:var(--font-display)] text-3xl font-bold text-[#0F172A]">
@@ -73,7 +73,7 @@ export default function EuropeDeskPage() {
               <ul className="space-y-3 pt-2 text-sm text-[#0F172A]">
                 {REGIONAL_DESKS.europe.partnerCapabilities.map((item) => (
                   <li key={item} className="flex items-start gap-2.5">
-                    <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#0F2942]" aria-hidden="true" />
+                    <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#003442]" aria-hidden="true" />
                     <span>{item}</span>
                   </li>
                 ))}
@@ -84,9 +84,9 @@ export default function EuropeDeskPage() {
               {euStudies.slice(0, 4).map((study) => (
                 <article
                   key={study.id}
-                  className="overflow-hidden rounded-2xl border border-[#E2E8F0] bg-[#F6F8FB]"
+                  className="overflow-hidden  border border-[#CBD5E1] bg-[#F8FAFC]"
                 >
-                  <div className="relative aspect-[3/2] w-full bg-[#0B192C]">
+                  <div className="relative aspect-[3/2] w-full bg-[#003442]">
                     <Image
                       src={study.imageSrc}
                       alt={study.imageAlt}
@@ -96,7 +96,7 @@ export default function EuropeDeskPage() {
                     />
                   </div>
                   <div className="p-5">
-                    <p className="font-[family-name:var(--font-mono)] text-[11px] font-semibold text-[#0F2942]">
+                    <p className="font-[family-name:var(--font-mono)] text-[11px] font-semibold text-[#003442]">
                       {study.region} · {study.standard}
                     </p>
                     <h3 className="mt-1.5 font-[family-name:var(--font-display)] text-base font-bold text-[#0F172A]">
@@ -111,7 +111,7 @@ export default function EuropeDeskPage() {
         </div>
       </section>
 
-      <section className="border-t border-[#E2E8F0] bg-[#F6F8FB] py-16">
+      <section className="border-t border-[#CBD5E1] bg-[#F8FAFC] py-16">
         <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
           <div className="mb-8 text-center">
             <h2 className="font-[family-name:var(--font-display)] text-3xl font-bold text-[#0F172A]">
