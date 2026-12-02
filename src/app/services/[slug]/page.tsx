@@ -3,7 +3,7 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { ArrowLeft, CheckCircle2, FileCode2, ShieldCheck } from 'lucide-react';
-import { ARKA_SERVICES } from '@/lib/arka-data';
+import { ARKA_SERVICES, JOB_PROCESS_STEPS } from '@/lib/arka-data';
 import { CadBlueprintGrid } from '@/components/visuals/CadBlueprintGrid';
 import { NdaCadRfqForm } from '@/components/forms/NdaCadRfqForm';
 
@@ -125,6 +125,43 @@ export default async function ServiceDetailPage({ params }: ServiceDetailProps) 
 
           <div className="mt-10">
             <CadBlueprintGrid standardLabel={service.standards.join(' · ')} />
+          </div>
+
+          {/* How Every Job Runs (4-Step Process) */}
+          <div className="mt-14 border-t border-[#CBD5E1] pt-12">
+            <h2 className="font-[family-name:var(--font-display)] text-2xl font-bold text-[#0F172A]">
+              How Every Job Runs
+            </h2>
+            <div className="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+              {JOB_PROCESS_STEPS.map((item) => (
+                <div key={item.step} className="border border-[#CBD5E1] bg-[#F8FAFC] p-5">
+                  <span className="inline-block bg-[#003442] px-2.5 py-0.5 font-[family-name:var(--font-mono)] text-xs font-bold text-[#BDFF00]">
+                    {item.step}
+                  </span>
+                  <h3 className="mt-3 font-[family-name:var(--font-display)] text-base font-bold text-[#0F172A]">
+                    {item.title}
+                  </h3>
+                  <p className="mt-1.5 text-xs leading-relaxed text-[#475569]">{item.desc}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+
+          {/* Technical FAQs */}
+          <div className="mt-14 border-t border-[#CBD5E1] pt-12">
+            <h2 className="font-[family-name:var(--font-display)] text-2xl font-bold text-[#0F172A]">
+              Technical Questions
+            </h2>
+            <div className="mt-6 grid gap-5 md:grid-cols-2">
+              {service.faqs.map((faq) => (
+                <div key={faq.q} className="border border-[#CBD5E1] bg-white p-6">
+                  <h3 className="font-[family-name:var(--font-display)] text-base font-bold text-[#003442]">
+                    {faq.q}
+                  </h3>
+                  <p className="mt-2 text-sm leading-relaxed text-[#475569]">{faq.a}</p>
+                </div>
+              ))}
+            </div>
           </div>
         </div>
       </section>

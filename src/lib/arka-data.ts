@@ -45,7 +45,31 @@ export interface ArkaServiceSpec {
   turnaround: string;
   startingAnchor: string;
   imageSrc: string;
+  faqs: { q: string; a: string }[];
 }
+
+export const JOB_PROCESS_STEPS = [
+  {
+    step: '01',
+    title: 'Send What You Have',
+    desc: 'Share CAD files, sketches, or redlined PDFs through our Mutual NDA intake.',
+  },
+  {
+    step: '02',
+    title: 'Query Sheet & Scope',
+    desc: 'We list missing dimensions, resin specs, or datum ambiguities upfront before modelling.',
+  },
+  {
+    step: '03',
+    title: 'Native CAD & DFM',
+    desc: 'Engineers build natively in SolidWorks or Siemens NX with practical injection moulding DFM.',
+  },
+  {
+    step: '04',
+    title: 'QA Check & Handover',
+    desc: 'Structured tolerance, interference, and BOM check prior to final delivery.',
+  },
+] as const;
 
 export const ARKA_SERVICES: readonly ArkaServiceSpec[] = [
   {
@@ -76,6 +100,16 @@ export const ARKA_SERVICES: readonly ArkaServiceSpec[] = [
     turnaround: 'Confirmed Per Project Scope',
     startingAnchor: 'Project-Based or Dedicated Resource',
     imageSrc: '/images/cnc-prototype-part.jpg',
+    faqs: [
+      {
+        q: 'Which CAD formats do you deliver?',
+        a: 'Native SolidWorks (.SLDPRT / .SLDASM) or Siemens NX (.PRT) with clean, editable feature trees, alongside neutral .STEP / .IGES files.',
+      },
+      {
+        q: 'Do you design enclosures from industrial design surfaces or sketches?',
+        a: 'Yes. We convert concept surfaces or hand sketches into production-ready plastic housings with ribs, screw bosses, snap-fits, and uniform wall thickness.',
+      },
+    ],
   },
   {
     slug: 'injection-moulding-dfm',
@@ -106,6 +140,16 @@ export const ARKA_SERVICES: readonly ArkaServiceSpec[] = [
     turnaround: 'Confirmed Per Project Scope',
     startingAnchor: 'Paid Pilot or Fixed Scope',
     imageSrc: '/images/fea-stress-simulation.jpg',
+    faqs: [
+      {
+        q: 'What does an Injection Moulding DFM review cover?',
+        a: 'Draft angle sufficiency, uniform wall thickness, rib-to-wall ratios (sink-mark risk), boss coring, undercuts/side-actions, and parting-line feasibility.',
+      },
+      {
+        q: 'Can you also update our 3D CAD after the DFM review?',
+        a: 'Yes. We can deliver the actionable DFM report alone or implement all agreed geometry fixes directly in your SolidWorks or Siemens NX files.',
+      },
+    ],
   },
   {
     slug: 'product-design-development',
@@ -135,6 +179,16 @@ export const ARKA_SERVICES: readonly ArkaServiceSpec[] = [
     turnaround: 'Confirmed Per Project Scope',
     startingAnchor: 'Project-Based or Long-Term Partnership',
     imageSrc: '/images/hero-gearbox-cad.jpg',
+    faqs: [
+      {
+        q: 'Can you handle overflow engineering change orders (ECOs)?',
+        a: 'Yes. We support existing product lines with assembly updates, component integration, interference checks, and controlled revision releases.',
+      },
+      {
+        q: 'How are project deliverables and timelines confirmed?',
+        a: 'Every project begins with a written query sheet and scope confirmation before engineering hours begin.',
+      },
+    ],
   },
   {
     slug: 'engineering-documentation',
@@ -164,6 +218,16 @@ export const ARKA_SERVICES: readonly ArkaServiceSpec[] = [
     turnaround: 'Confirmed Per Project Scope',
     startingAnchor: 'Overflow Support or Fixed Scope',
     imageSrc: '/images/sheet-metal-spm.jpg',
+    faqs: [
+      {
+        q: 'Do you use our company title blocks and drawing standards?',
+        a: 'Yes. Drawings are detailed inside your exact border/template following ISO 20457, ASME Y14.5, ISO GPS, or BS 8888.',
+      },
+      {
+        q: 'What is included in a release documentation pack?',
+        a: '2D manufacturing PDFs, native drawing files (.SLDDRW / .PRT), structured Bills of Materials (BOM), and revision history logs.',
+      },
+    ],
   },
 ] as const;
 

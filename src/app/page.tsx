@@ -13,9 +13,9 @@ import {
 
 export const metadata: Metadata = {
   title:
-    'Arka Engineering Solutions | Plastic Product Design & Injection Moulding DFM',
+    'Arka Engineering Solutions | Mechanical Design & CAD Outsourcing (Hyderabad, India)',
   description:
-    'ARKA ENGINEERING SOLUTIONS LLP (Hyderabad, India) — Plastic component design, injection moulding DFM, product development, and engineering documentation in SolidWorks & Siemens NX.',
+    'Mechanical engineering & CAD outsourcing from Hyderabad, India: plastic component design, injection moulding DFM, product development, and 2D/BOM documentation in SolidWorks & Siemens NX.',
 };
 
 const OUTCOMES = [
@@ -56,24 +56,46 @@ export default function HomePage() {
           className="pointer-events-none absolute inset-0 bg-gradient-to-r from-[#00242E]/95 via-[#003442]/82 to-[#003442]/35"
         />
 
-        <div className="relative mx-auto max-w-7xl px-4 py-20 sm:px-6 sm:py-24 lg:px-8 lg:py-28">
+        <div className="relative mx-auto max-w-7xl px-4 py-16 sm:px-6 sm:py-22 lg:px-8 lg:py-24">
           <div className="max-w-3xl space-y-5">
-            <h1 className="font-[family-name:var(--font-display)] text-4xl leading-[1.08] font-semibold tracking-[-0.025em] text-white sm:text-5xl lg:text-[54px]">
-              Plastic Product Design &amp; Development.
-            </h1>
-
-            <p className="font-[family-name:var(--font-display)] text-xl font-medium text-[#00E5FF] sm:text-2xl">
-              From Concept to Manufacturing
+            <p className="inline-block border border-[#BDFF00]/60 bg-[#00242E]/85 px-3 py-1 font-[family-name:var(--font-mono)] text-xs font-semibold tracking-wider text-[#BDFF00] uppercase">
+              Mechanical engineering &amp; CAD outsourcing · Hyderabad, India
             </p>
 
+            <h1 className="font-[family-name:var(--font-display)] text-4xl leading-[1.08] font-semibold tracking-[-0.025em] text-white sm:text-5xl lg:text-[52px]">
+              Mechanical design &amp; CAD outsourcing, without the overhead
+            </h1>
+
             <p className="max-w-2xl text-base leading-[1.75] text-[#E2E8F0] sm:text-lg">
-              Hyderabad-based engineering studio focused on plastic component design, injection
-              moulding design for manufacturability (DFM), and manufacturing-ready CAD documentation
-              in <strong className="font-semibold text-white">SolidWorks</strong> and{' '}
+              From Hyderabad, India, <strong className="font-semibold text-white">ARKA ENGINEERING SOLUTIONS</strong>{' '}
+              designs, models, and details plastic components, injection moulding DFM packages,
+              product assemblies, and manufacturing documentation for OEMs across India, USA, UK
+              &amp; UAE—natively inside <strong className="font-semibold text-white">SolidWorks</strong> and{' '}
               <strong className="font-semibold text-white">Siemens NX</strong>.
             </p>
 
-            <div className="flex flex-wrap items-center gap-4 pt-3">
+            <ul className="space-y-2 text-sm text-[#E2E8F0]">
+              <li className="flex items-start gap-2.5">
+                <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#BDFF00]" aria-hidden="true" />
+                <span>
+                  <strong className="text-white">Native delivery</strong> in SolidWorks and Siemens NX, saved to your version &amp; template
+                </span>
+              </li>
+              <li className="flex items-start gap-2.5">
+                <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#00E5FF]" aria-hidden="true" />
+                <span>
+                  <strong className="text-white">Your standard:</strong> ISO 20457, ASME Y14.5, ISO GPS, BS 8888, or your own border
+                </span>
+              </li>
+              <li className="flex items-start gap-2.5">
+                <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#BDFF00]" aria-hidden="true" />
+                <span>
+                  <strong className="text-white">No surprises:</strong> Mutual NDA before files, query &amp; DFM check upfront, itemized quotation
+                </span>
+              </li>
+            </ul>
+
+            <div className="flex flex-wrap items-center gap-4 pt-2">
               <Link
                 href="/rfq"
                 className="inline-flex min-h-[48px] items-center gap-2 bg-[#BDFF00] px-6 text-sm font-bold text-[#000000] transition-[transform,background-color] duration-150 [transition-timing-function:var(--ease-out)] hover:bg-white active:scale-[0.98] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#BDFF00]"
@@ -88,11 +110,6 @@ export default function HomePage() {
                 <span>Explore Core Services</span>
               </Link>
             </div>
-
-            <p className="pt-2 text-xs font-medium tracking-wide text-[#CBD5E1]">
-              India · USA · United Kingdom · UAE &nbsp;|&nbsp; SolidWorks &amp; Siemens NX
-              &nbsp;|&nbsp; Mutual NDA Protected
-            </p>
           </div>
         </div>
       </section>
@@ -142,9 +159,16 @@ export default function HomePage() {
       <section className="border-b-2 border-[#0F172A] bg-[#003442] py-16 text-white sm:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="flex flex-wrap items-end justify-between gap-6">
-            <h2 className="max-w-2xl font-[family-name:var(--font-display)] text-3xl font-semibold tracking-[-0.02em] text-white sm:text-4xl">
-              Focused Plastic Design, DFM &amp; CAD Documentation.
-            </h2>
+            <div className="max-w-2xl">
+              <h2 className="font-[family-name:var(--font-display)] text-3xl font-semibold tracking-[-0.02em] text-white sm:text-4xl">
+                Everything a manufacturer sends to a drawing office, from one engineering team.
+              </h2>
+              <p className="mt-3 text-sm leading-[1.7] text-[#CBD5E1]">
+                Four focused plastic product design, DFM, and documentation services. Click Learn
+                more on any card to review the inputs we need, deliverables, standards applied, and
+                process.
+              </p>
+            </div>
             <Link
               href="/services"
               className="inline-flex min-h-[44px] items-center gap-2 border-2 border-white px-5 text-sm font-semibold text-white transition-[transform,border-color,color] duration-150 [transition-timing-function:var(--ease-out)] hover:border-[#BDFF00] hover:text-[#BDFF00] active:scale-[0.98]"
@@ -200,7 +224,7 @@ export default function HomePage() {
                       href={`/services/${service.slug}`}
                       className={`flex min-h-[44px] w-full items-center justify-center gap-2 px-4 text-sm font-bold transition-[transform,background-color] duration-150 [transition-timing-function:var(--ease-out)] active:scale-[0.98] ${accentBg} hover:bg-white`}
                     >
-                      <span>Explore {service.title}</span>
+                      <span>Learn more</span>
                       <ArrowRight className="h-4 w-4" aria-hidden="true" />
                     </Link>
                   </div>
@@ -247,9 +271,16 @@ export default function HomePage() {
       {/* 4. WHY ARKA? & ENGAGEMENT MODELS (Varied Editorial Layout) */}
       <section className="border-b-2 border-[#0F172A] bg-white py-16 sm:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <h2 className="max-w-2xl font-[family-name:var(--font-display)] text-3xl font-semibold tracking-[-0.02em] text-[#0F172A] sm:text-4xl">
-            Why Engineering &amp; Moulding Teams Work With ARKA.
-          </h2>
+          <div className="max-w-3xl">
+            <h2 className="font-[family-name:var(--font-display)] text-3xl font-semibold tracking-[-0.02em] text-[#0F172A] sm:text-4xl">
+              Outsourcing fails on unclear inputs, unchecked outputs and surprise scopes. We removed all three.
+            </h2>
+            <p className="mt-3 text-base leading-[1.75] text-[#475569]">
+              Our workflow is built around what product manufacturers and injection moulders need
+              most: clear upfront questions, practical DFM before tooling, and native CAD files that
+              open cleanly.
+            </p>
+          </div>
 
           <div className="mt-10 grid gap-x-10 gap-y-8 sm:grid-cols-2 lg:grid-cols-3">
             {TRUST_PILLARS.map((pillar) => (
