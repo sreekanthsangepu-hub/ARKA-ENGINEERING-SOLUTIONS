@@ -15,12 +15,12 @@ const GLOBAL_REGIONS = [
   {
     label: 'USA',
     href: '/usa',
-    subtitle: 'ASME Y14.5 · Imperial & Dual-Unit · EST/PST',
+    subtitle: 'ASME Y14.5 · EST/PST Overlap',
   },
   {
-    label: 'Europe',
+    label: 'United Kingdom & Europe',
     href: '/europe',
-    subtitle: 'ISO GPS · DIN / BS 8888 · EU 2023/1230 · CET',
+    subtitle: 'BS 8888 · ISO GPS · GMT/CET Overlap',
   },
 ] as const;
 
@@ -50,14 +50,13 @@ export function ArkaHeader() {
   }, []);
 
   return (
-    <header className="sticky top-0 z-50 border-b border-[#E2E8F0] bg-white/95 backdrop-blur-md">
-      {/* Main Unified Crisp White Sticky Nav */}
+    <header className="sticky top-0 z-50 border-b-2 border-[#003442] bg-white">
       <div>
-        <div className="mx-auto flex h-[74px] max-w-7xl items-center justify-between gap-4 px-4 sm:px-6 lg:px-8">
+        <div className="mx-auto flex h-[76px] max-w-7xl items-center justify-between gap-4 px-4 sm:px-6 lg:px-8">
           <Link
             href="/"
             aria-label="Arka Engineering Solutions — Home"
-            className="inline-flex min-h-[44px] items-center focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0F2942]"
+            className="inline-flex min-h-[44px] items-center focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#003442]"
           >
             <ArkaLogo variant="dark" />
           </Link>
@@ -67,13 +66,13 @@ export function ArkaHeader() {
               <Link
                 key={item.href}
                 href={item.href}
-                className="inline-flex min-h-[44px] items-center rounded-lg px-3.5 text-sm font-medium text-[#0F172A] transition-colors hover:bg-[#F6F8FB] hover:text-[#0F2942] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0F2942]"
+                className="inline-flex min-h-[44px] items-center px-3.5 text-sm font-semibold text-[#0F172A] transition-colors hover:bg-[#F1F5F9] hover:text-[#003442] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#003442]"
               >
                 {item.label}
               </Link>
             ))}
 
-            {/* Global Dropdown (USA & Europe) */}
+            {/* Global Dropdown (USA & UK/Europe) */}
             <div
               ref={globalMenuRef}
               className="relative"
@@ -85,9 +84,9 @@ export function ArkaHeader() {
                 aria-expanded={globalOpen}
                 aria-haspopup="menu"
                 onClick={() => setGlobalOpen((prev) => !prev)}
-                className="inline-flex min-h-[44px] cursor-pointer items-center gap-1.5 rounded-lg px-3.5 text-sm font-medium text-[#0F172A] transition-colors hover:bg-[#F6F8FB] hover:text-[#0F2942] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0F2942]"
+                className="inline-flex min-h-[44px] cursor-pointer items-center gap-1.5 px-3.5 text-sm font-semibold text-[#0F172A] transition-colors hover:bg-[#F1F5F9] hover:text-[#003442] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#003442]"
               >
-                <Globe2 className="h-4 w-4 text-[#1D5BD6]" aria-hidden="true" />
+                <Globe2 className="h-4 w-4 text-[#003442]" aria-hidden="true" />
                 <span>Global</span>
                 <ChevronDown
                   className={`h-3.5 w-3.5 text-[#475569] transition-transform duration-150 ${
@@ -100,17 +99,17 @@ export function ArkaHeader() {
               {globalOpen && (
                 <div
                   role="menu"
-                  aria-label="Global Engineering Desks"
+                  aria-label="Global Target Markets"
                   className="absolute top-full left-0 z-50 w-72 pt-1.5"
                 >
-                  <div className="rounded-xl border border-[#E2E8F0] bg-white p-1.5 shadow-lg">
+                  <div className="border-2 border-[#003442] bg-white p-1.5 shadow-lg">
                     {GLOBAL_REGIONS.map((region) => (
                       <Link
                         key={region.href}
                         href={region.href}
                         role="menuitem"
                         onClick={() => setGlobalOpen(false)}
-                        className="block rounded-lg px-3.5 py-2.5 transition-colors hover:bg-[#F6F8FB]"
+                        className="block px-3.5 py-2.5 transition-colors hover:bg-[#F1F5F9]"
                       >
                         <p className="text-sm font-semibold text-[#0F172A]">{region.label}</p>
                         <p className="mt-0.5 text-xs text-[#475569]">{region.subtitle}</p>
@@ -123,7 +122,7 @@ export function ArkaHeader() {
 
             <Link
               href="/contact"
-              className="inline-flex min-h-[44px] items-center rounded-lg px-3.5 text-sm font-medium text-[#0F172A] transition-colors hover:bg-[#F6F8FB] hover:text-[#0F2942] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0F2942]"
+              className="inline-flex min-h-[44px] items-center px-3.5 text-sm font-semibold text-[#0F172A] transition-colors hover:bg-[#F1F5F9] hover:text-[#003442] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#003442]"
             >
               Contact
             </Link>
@@ -132,9 +131,9 @@ export function ArkaHeader() {
           <div className="flex items-center gap-2">
             <Link
               href="/rfq"
-              className="hidden min-h-[44px] items-center justify-center rounded-lg bg-[#1D5BD6] px-5 text-sm font-semibold text-white shadow-sm transition-colors hover:bg-[#1648AD] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0F2942] sm:inline-flex"
+              className="hidden min-h-[44px] items-center justify-center bg-[#000000] px-5 text-sm font-semibold text-white transition-colors hover:bg-[#003442] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#003442] sm:inline-flex"
             >
-              Request NDA Quote
+              Request DFM Review
             </Link>
 
             <button
@@ -142,7 +141,7 @@ export function ArkaHeader() {
               onClick={() => setMobileOpen((prev) => !prev)}
               aria-expanded={mobileOpen}
               aria-label={mobileOpen ? 'Close navigation menu' : 'Open navigation menu'}
-              className="inline-flex h-11 w-11 cursor-pointer items-center justify-center rounded-lg border border-[#E2E8F0] bg-white text-[#0B192C] lg:hidden"
+              className="inline-flex h-11 w-11 cursor-pointer items-center justify-center border-2 border-[#003442] bg-white text-[#003442] lg:hidden"
             >
               {mobileOpen ? (
                 <X className="h-5 w-5" aria-hidden="true" />
@@ -165,7 +164,7 @@ export function ArkaHeader() {
                   key={item.href}
                   href={item.href}
                   onClick={() => setMobileOpen(false)}
-                  className="flex min-h-[44px] items-center rounded-lg px-3 text-sm font-medium text-[#0F172A] hover:bg-[#F6F8FB]"
+                  className="flex min-h-[44px] items-center px-3 text-sm font-semibold text-[#0F172A] hover:bg-[#F1F5F9]"
                 >
                   {item.label}
                 </Link>
@@ -176,10 +175,10 @@ export function ArkaHeader() {
                   type="button"
                   aria-expanded={mobileGlobalOpen}
                   onClick={() => setMobileGlobalOpen((prev) => !prev)}
-                  className="flex min-h-[44px] w-full cursor-pointer items-center justify-between rounded-lg px-3 text-sm font-medium text-[#0F172A] hover:bg-[#F6F8FB]"
+                  className="flex min-h-[44px] w-full cursor-pointer items-center justify-between px-3 text-sm font-semibold text-[#0F172A] hover:bg-[#F1F5F9]"
                 >
                   <span className="inline-flex items-center gap-2">
-                    <Globe2 className="h-4 w-4 text-[#1D5BD6]" aria-hidden="true" />
+                    <Globe2 className="h-4 w-4 text-[#003442]" aria-hidden="true" />
                     <span>Global</span>
                   </span>
                   <ChevronDown
@@ -190,7 +189,7 @@ export function ArkaHeader() {
                   />
                 </button>
                 {mobileGlobalOpen && (
-                  <div className="ml-4 flex flex-col gap-1 border-l border-[#E2E8F0] pl-3">
+                  <div className="ml-4 flex flex-col gap-1 border-l-2 border-[#003442] pl-3">
                     {GLOBAL_REGIONS.map((region) => (
                       <Link
                         key={region.href}
@@ -199,7 +198,7 @@ export function ArkaHeader() {
                           setMobileGlobalOpen(false);
                           setMobileOpen(false);
                         }}
-                        className="flex min-h-[40px] items-center rounded-lg px-3 text-sm font-medium text-[#334155] hover:bg-[#F6F8FB]"
+                        className="flex min-h-[40px] items-center px-3 text-sm font-medium text-[#334155] hover:bg-[#F1F5F9]"
                       >
                         {region.label}
                       </Link>
@@ -211,7 +210,7 @@ export function ArkaHeader() {
               <Link
                 href="/contact"
                 onClick={() => setMobileOpen(false)}
-                className="flex min-h-[44px] items-center rounded-lg px-3 text-sm font-medium text-[#0F172A] hover:bg-[#F6F8FB]"
+                className="flex min-h-[44px] items-center px-3 text-sm font-semibold text-[#0F172A] hover:bg-[#F1F5F9]"
               >
                 Contact
               </Link>
@@ -219,9 +218,9 @@ export function ArkaHeader() {
               <Link
                 href="/rfq"
                 onClick={() => setMobileOpen(false)}
-                className="mt-2 inline-flex min-h-[44px] items-center justify-center rounded-lg bg-[#1D5BD6] px-5 text-sm font-semibold text-white hover:bg-[#1648AD]"
+                className="mt-2 inline-flex min-h-[44px] items-center justify-center bg-[#000000] px-5 text-sm font-semibold text-white hover:bg-[#003442]"
               >
-                Request NDA Quote
+                Request DFM Review
               </Link>
             </div>
           </nav>

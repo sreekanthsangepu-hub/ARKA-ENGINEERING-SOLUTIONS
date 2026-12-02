@@ -1,164 +1,279 @@
 import type { Metadata } from 'next';
-import Image from 'next/image';
 import Link from 'next/link';
-import {
-  ArrowRight,
-  CheckCircle2,
-  Clock,
-  Globe2,
-  Layers,
-  Lock,
-  ShieldCheck,
-  Wrench,
-} from 'lucide-react';
+import { ArrowRight, Check, CheckCircle2, Globe2, Layers, ShieldCheck } from 'lucide-react';
 import {
   ARKA_BRAND,
   ARKA_SERVICES,
   CAD_PLATFORMS,
-  DRAWING_STANDARDS,
   ENGAGEMENT_MODELS,
-  ENGINEERING_INSIGHTS,
   INDUSTRY_SECTORS,
-  REGIONAL_DESKS,
+  TARGET_MARKETS,
   TRUST_PILLARS,
-  WORK_CASE_STUDIES,
-  type ServiceGroup,
 } from '@/lib/arka-data';
-import { CadBlueprintGrid } from '@/components/visuals/CadBlueprintGrid';
-import { NdaCadRfqForm } from '@/components/forms/NdaCadRfqForm';
 
 export const metadata: Metadata = {
-  title: 'Arka Engineering Solutions | Mechanical Design & CAD Outsourcing',
+  title:
+    'Arka Engineering Solutions | Plastic Product Design & Injection Moulding DFM',
   description:
-    'Mechanical design & CAD outsourcing, native 3D CAD modelling, plastic & sheet metal engineering, GD&T manufacturing drawings, and Ansys FEA/CFD simulation under Mutual NDA.',
+    'ARKA ENGINEERING SOLUTIONS LLP (Hyderabad, India) — Plastic component design, injection moulding DFM, product development, and engineering documentation in SolidWorks & Siemens NX.',
 };
 
-const SERVICE_GROUPS: readonly ServiceGroup[] = [
-  'Design & Drafting',
-  'Simulation & Conversion',
-  'Manufacturing Support',
-  'Automation & Teams',
-];
-
-const HERO_GRID_STYLE = {
-  backgroundImage:
-    'linear-gradient(to right, rgba(255, 255, 255, 0.04) 1px, transparent 1px), linear-gradient(to bottom, rgba(255, 255, 255, 0.04) 1px, transparent 1px)',
-  backgroundSize: '48px 48px',
-};
+const OUTCOMES = [
+  {
+    title: 'Improve product design quality.',
+    desc: 'Wall thickness, ribs, bosses, draft angles, and enclosure geometry engineered right from the start.',
+  },
+  {
+    title: 'Reduce design iterations.',
+    desc: 'Practical injection moulding DFM reviews and parting-line feasibility checks before committing to tooling.',
+  },
+  {
+    title: 'Accelerate product development.',
+    desc: 'Manufacturing-ready 3D CAD models, 2D drawings, Bills of Materials (BOM), and revision documentation.',
+  },
+] as const;
 
 export default function HomePage() {
   return (
     <>
-      {/* 1. ORIGINAL EXECUTIVE HERO (#0B192C Graphite Titanium) */}
-      <section
-        className="relative overflow-hidden bg-[#0B192C] pt-14 pb-16 text-white sm:pt-20 sm:pb-24"
-        style={HERO_GRID_STYLE}
-      >
+      {/* 1. HERO SECTION — Lag-Free Native MP4 Video Background (fwengineering.co.uk style) */}
+      <section className="relative overflow-hidden border-b-4 border-[#BDFF00] bg-[#002833] text-white">
+        <video
+          autoPlay
+          muted
+          loop
+          playsInline
+          preload="auto"
+          poster="/images/arka-hero-poster.jpg"
+          aria-hidden="true"
+          className="pointer-events-none absolute inset-0 h-full w-full object-cover opacity-90"
+        >
+          <source src="/videos/arka-hero.mp4" type="video/mp4" />
+        </video>
+
+        {/* Smooth left-to-right gradient scrim for ultra-crisp text contrast */}
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute inset-0"
-          style={{
-            background:
-              'radial-gradient(760px 440px at 88% 12%, rgba(29, 91, 214, 0.22), transparent 65%), radial-gradient(520px 360px at 10% 90%, rgba(15, 41, 66, 0.35), transparent 60%)',
-          }}
+          className="pointer-events-none absolute inset-0 bg-gradient-to-r from-[#00242E]/95 via-[#003442]/82 to-[#003442]/35"
         />
 
-        <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="grid gap-12 lg:grid-cols-12 lg:items-center">
-            <div className="space-y-6 lg:col-span-7">
-              <div className="inline-flex items-center gap-2.5 rounded-full border border-[#E2E8F0]/20 bg-[#11223A] px-4 py-1.5 font-[family-name:var(--font-mono)] text-[11px] font-medium tracking-wider text-[#93C5FD] uppercase">
-                <span>B2B CAD Outsourcing · Native 3D CAD · Plastic &amp; Sheet Metal · FEA/CFD</span>
-              </div>
+        <div className="relative mx-auto max-w-7xl px-4 py-20 sm:px-6 sm:py-24 lg:px-8 lg:py-28">
+          <div className="max-w-3xl space-y-6">
+            <p className="inline-block border border-[#BDFF00]/50 bg-[#00242E]/80 px-3 py-1 font-[family-name:var(--font-mono)] text-xs font-semibold tracking-[0.14em] text-[#BDFF00] uppercase">
+              ARKA ENGINEERING SOLUTIONS · HYDERABAD, INDIA
+            </p>
 
-              <h1 className="font-[family-name:var(--font-display)] text-4xl leading-[1.08] font-extrabold tracking-tight text-white sm:text-5xl lg:text-[54px]">
-                Mechanical Design &amp; CAD Outsourcing, Without the Overhead
-              </h1>
+            <h1 className="font-[family-name:var(--font-display)] text-4xl leading-[1.1] font-semibold tracking-tight text-white sm:text-5xl lg:text-[54px]">
+              Plastic Product Design &amp; Development.
+            </h1>
 
-              <p className="max-w-2xl text-base leading-relaxed text-[#CBD5E1] sm:text-lg">
-                Outsource 3D parametric assemblies, plastic &amp; sheet metal designs, GD&amp;T
-                production drawings, and Ansys simulation—delivered natively inside your{' '}
-                <strong className="text-white">
-                  SolidWorks, Inventor, Creo, NX, or AutoCAD
-                </strong>{' '}
-                templates under Mutual NDA.
-              </p>
+            <p className="font-[family-name:var(--font-display)] text-xl font-medium text-[#00E5FF] sm:text-2xl">
+              From Concept to Manufacturing
+            </p>
 
-              <ul className="space-y-2.5 text-sm text-[#E2E8F0]">
-                <li className="flex items-start gap-2.5">
-                  <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#1D5BD6]" aria-hidden="true" />
-                  <span>Dedicated CAD outsourcing pods for plastic, sheet metal &amp; mechanical assemblies</span>
-                </li>
-                <li className="flex items-start gap-2.5">
-                  <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#1D5BD6]" aria-hidden="true" />
-                  <span>ASME Y14.5, ISO GPS, DIN EN ISO, BS 8888 &amp; EU 2023/1230 compliance</span>
-                </li>
-                <li className="flex items-start gap-2.5">
-                  <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#1D5BD6]" aria-hidden="true" />
-                  <span>Two-engineer peer review prior to delivery · Mutual NDA protection</span>
-                </li>
-              </ul>
+            <p className="max-w-2xl text-base leading-[1.75] text-[#E2E8F0] sm:text-lg">
+              Specialist plastic component design, injection moulding design for manufacturability
+              (DFM), and manufacturing-ready CAD documentation in{' '}
+              <strong className="font-semibold text-white">SolidWorks</strong> and{' '}
+              <strong className="font-semibold text-white">Siemens NX</strong>.
+            </p>
 
-              <div className="flex flex-wrap items-center gap-4 pt-2">
-                <Link
-                  href="#rfq"
-                  className="inline-flex min-h-[48px] items-center gap-2 rounded-full bg-[#1D5BD6] px-7 text-sm font-semibold text-white transition-colors hover:bg-[#1648AD] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
-                >
-                  <span>Request NDA Quote</span>
-                  <ArrowRight className="h-4 w-4" aria-hidden="true" />
-                </Link>
-                <Link
-                  href="#capabilities"
-                  className="inline-flex min-h-[48px] items-center gap-2 rounded-full border border-white/25 bg-[#11223A] px-6 text-sm font-semibold text-white transition-colors hover:border-[#1D5BD6]"
-                >
-                  <span>View Capabilities</span>
-                </Link>
-              </div>
+            <div className="flex flex-wrap items-center gap-4 pt-2">
+              <Link
+                href="/rfq"
+                className="inline-flex min-h-[48px] items-center gap-2 bg-[#BDFF00] px-6 text-sm font-bold text-[#000000] transition-colors hover:bg-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#BDFF00]"
+              >
+                <span>Request a DFM / CAD Review</span>
+                <ArrowRight className="h-4 w-4" aria-hidden="true" />
+              </Link>
+              <Link
+                href="/services"
+                className="inline-flex min-h-[48px] items-center gap-2 border-2 border-white bg-[#00242E]/70 px-6 text-sm font-semibold text-white transition-colors hover:border-[#00E5FF] hover:text-[#00E5FF]"
+              >
+                <span>Explore Core Services</span>
+              </Link>
             </div>
 
-            <div className="lg:col-span-5">
-              <div className="relative overflow-hidden rounded-2xl border border-white/15 bg-[#11223A] shadow-2xl">
-                <div className="relative aspect-[3/2] w-full">
-                  <Image
-                    src="/images/hero-gearbox-cad.jpg"
-                    alt="3D CAD cutaway of an industrial spiral helical bevel gearbox assembly showing splined shafts, bearings, and cast housing"
-                    fill
-                    priority
-                    sizes="(max-width: 1024px) 100vw, 42vw"
-                    className="object-cover"
-                  />
-                </div>
-                <div className="grid grid-cols-2 gap-3 border-t border-white/10 bg-[#0B192C] p-4 font-[family-name:var(--font-mono)] text-[11px]">
-                  <div>
-                    <p className="text-[#9CA3AF]">VERIFICATION PROTOCOL</p>
-                    <p className="mt-0.5 font-semibold text-white">ASME Y14.5 / ISO GPS</p>
-                  </div>
-                  <div>
-                    <p className="text-[#9CA3AF]">QUOTE TURNAROUND</p>
-                    <p className="mt-0.5 font-semibold text-[#93C5FD]">{ARKA_BRAND.responseSla}</p>
-                  </div>
-                </div>
-              </div>
+            <div className="flex flex-wrap items-center gap-x-6 gap-y-2 pt-3 font-[family-name:var(--font-mono)] text-xs text-[#CBD5E1]">
+              <span>India · USA · United Kingdom · UAE</span>
+              <span className="text-[#BDFF00]">|</span>
+              <span>SolidWorks &amp; Siemens NX</span>
+              <span className="text-[#BDFF00]">|</span>
+              <span>Mutual NDA Protected</span>
             </div>
           </div>
+        </div>
+      </section>
 
-          {/* Native CAD Strip */}
-          <div className="mt-12 border-t border-white/10 pt-8">
-            <p className="mb-4 font-[family-name:var(--font-mono)] text-[11px] tracking-[0.16em] text-[#9CA3AF] uppercase">
-              Native Engineering Platforms
-            </p>
-            <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-7">
-              {CAD_PLATFORMS.map((cad) => (
-                <Link
-                  key={cad.slug}
-                  href={`/software/${cad.slug}`}
-                  className="flex min-h-[56px] flex-col justify-center rounded-xl border border-white/10 bg-[#11223A] px-3.5 py-2.5 transition-colors hover:border-[#1D5BD6]"
+      {/* 2. ABOUT US & PRACTICAL OUTCOMES (White 2-Column Split — fwengineering.co.uk layout) */}
+      <section className="border-b-2 border-[#0F172A] bg-white py-16 sm:py-20">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div className="grid gap-12 lg:grid-cols-12 lg:items-start">
+            {/* Left Column: About Us */}
+            <div className="space-y-5 lg:col-span-6">
+              <p className="font-[family-name:var(--font-mono)] text-xs font-bold tracking-[0.16em] text-[#003442] uppercase">
+                About Us
+              </p>
+              <h2 className="font-[family-name:var(--font-display)] text-3xl leading-[1.18] font-semibold tracking-tight text-[#0F172A] sm:text-4xl">
+                Practical plastic component engineering from concept to manufacturing.
+              </h2>
+              <p className="text-base leading-[1.8] text-[#334155]">
+                <strong className="font-semibold text-[#0F172A]">ARKA ENGINEERING SOLUTIONS</strong>{' '}
+                is an engineering design and product development company based in Hyderabad, India,
+                focused on plastic component design and injection moulding design for
+                manufacturability (DFM).
+              </p>
+              <p className="text-base leading-[1.8] text-[#334155]">
+                We support product manufacturers, engineering companies and injection moulding
+                businesses with reliable CAD design services, engineering modifications and
+                manufacturing-ready documentation. Our objective is to help customers improve
+                product design quality, reduce design iterations and accelerate product development
+                through practical engineering solutions.
+              </p>
+            </div>
+
+            {/* Right Column: 3 Quantified / Practical Outcomes */}
+            <div className="space-y-6 lg:col-span-6">
+              {OUTCOMES.map((item) => (
+                <div
+                  key={item.title}
+                  className="border-2 border-[#0F172A] bg-[#F8FAFC] p-6 transition-colors hover:border-[#003442]"
                 >
-                  <span className="font-[family-name:var(--font-display)] text-xs font-semibold text-white">
-                    {cad.name}
-                  </span>
-                  <span className="mt-0.5 font-[family-name:var(--font-mono)] text-[10px] text-[#93C5FD]">
-                    {cad.nativeFormats.split('·')[0]?.trim()}
-                  </span>
+                  <div className="flex items-start gap-3.5">
+                    <span className="mt-0.5 inline-flex h-7 w-7 shrink-0 items-center justify-center bg-[#003442] text-[#BDFF00]">
+                      <Check className="h-4 w-4 stroke-[3]" aria-hidden="true" />
+                    </span>
+                    <div>
+                      <h3 className="font-[family-name:var(--font-display)] text-xl font-semibold text-[#0F172A]">
+                        {item.title}
+                      </h3>
+                      <p className="mt-1.5 text-sm leading-[1.7] text-[#334155]">{item.desc}</p>
+                    </div>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* 3. OUR CORE SERVICES & SOFTWARE (Deep Petrol Teal #003442 Band with Lime & Cyan Accents) */}
+      <section className="border-b-2 border-[#0F172A] bg-[#003442] py-16 text-white sm:py-20">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div className="flex flex-wrap items-end justify-between gap-6">
+            <div>
+              <p className="font-[family-name:var(--font-mono)] text-xs font-semibold tracking-[0.16em] text-[#BDFF00] uppercase">
+                Our Core Services
+              </p>
+              <h2 className="mt-2 font-[family-name:var(--font-display)] text-3xl font-semibold tracking-tight text-white sm:text-4xl">
+                Focused Plastic Design, DFM &amp; CAD Documentation.
+              </h2>
+            </div>
+            <Link
+              href="/services"
+              className="inline-flex min-h-[44px] items-center gap-2 border-2 border-white px-5 text-sm font-semibold text-white transition-colors hover:border-[#BDFF00] hover:text-[#BDFF00]"
+            >
+              <span>View All Service Details</span>
+              <ArrowRight className="h-4 w-4" aria-hidden="true" />
+            </Link>
+          </div>
+
+          <div className="mt-10 grid gap-6 md:grid-cols-2">
+            {ARKA_SERVICES.map((service, idx) => {
+              const isLime = idx === 0 || idx === 3;
+              const accentBorder = isLime ? 'border-[#BDFF00]' : 'border-[#00E5FF]';
+              const accentBg = isLime ? 'bg-[#BDFF00] text-[#000000]' : 'bg-[#00E5FF] text-[#000000]';
+              const accentText = isLime ? 'text-[#BDFF00]' : 'text-[#00E5FF]';
+
+              return (
+                <div
+                  key={service.slug}
+                  className={`flex flex-col justify-between border-2 ${accentBorder} bg-[#002631] p-7`}
+                >
+                  <div>
+                    <div className="flex items-center justify-between gap-3">
+                      <span
+                        className={`inline-block px-2.5 py-1 font-[family-name:var(--font-mono)] text-[11px] font-bold uppercase ${accentBg}`}
+                      >
+                        0{idx + 1} · Core Service
+                      </span>
+                      <span className="font-[family-name:var(--font-mono)] text-xs text-[#CBD5E1]">
+                        SolidWorks · Siemens NX
+                      </span>
+                    </div>
+
+                    <h3
+                      className={`mt-4 border-b-2 pb-3 font-[family-name:var(--font-display)] text-2xl font-semibold text-white ${accentBorder}`}
+                    >
+                      {service.title}
+                    </h3>
+
+                    <p className="mt-4 text-sm leading-[1.7] text-[#E2E8F0]">
+                      {service.shortDesc}
+                    </p>
+
+                    <ul className="mt-5 space-y-2.5 text-sm text-white">
+                      {service.bullets.map((bullet) => (
+                        <li key={bullet} className="flex items-start gap-2.5">
+                          <CheckCircle2
+                            className={`mt-0.5 h-4 w-4 shrink-0 ${accentText}`}
+                            aria-hidden="true"
+                          />
+                          <span>{bullet}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+
+                  <div className="mt-7 pt-4">
+                    <Link
+                      href={`/services/${service.slug}`}
+                      className={`flex min-h-[44px] w-full items-center justify-center gap-2 px-4 text-sm font-bold transition-colors ${accentBg} hover:bg-white`}
+                    >
+                      <span>Explore {service.title}</span>
+                      <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                    </Link>
+                  </div>
+                </div>
+              );
+            })}
+          </div>
+
+          {/* Engineering Software Strip */}
+          <div className="mt-14 border-t border-white/15 pt-10">
+            <div className="flex flex-wrap items-center justify-between gap-4">
+              <div>
+                <p className="font-[family-name:var(--font-mono)] text-xs font-semibold tracking-[0.16em] text-[#00E5FF] uppercase">
+                  Engineering Software
+                </p>
+                <h3 className="mt-1 font-[family-name:var(--font-display)] text-2xl font-semibold text-white">
+                  Native CAD Delivery in SolidWorks &amp; Siemens NX
+                </h3>
+              </div>
+            </div>
+
+            <div className="mt-6 grid gap-6 md:grid-cols-2">
+              {CAD_PLATFORMS.map((sw) => (
+                <Link
+                  key={sw.slug}
+                  href={`/software/${sw.slug}`}
+                  className="group flex flex-col justify-between border-2 border-white/25 bg-[#002029] p-6 transition-colors hover:border-[#BDFF00]"
+                >
+                  <div>
+                    <div className="flex items-center justify-between gap-2">
+                      <span className="font-[family-name:var(--font-display)] text-xl font-semibold text-white group-hover:text-[#BDFF00]">
+                        {sw.name}
+                      </span>
+                      <span className="font-[family-name:var(--font-mono)] text-xs text-[#94A3B8]">
+                        {sw.nativeFormats}
+                      </span>
+                    </div>
+                    <p className="mt-2.5 text-sm leading-[1.7] text-[#CBD5E1]">{sw.summary}</p>
+                  </div>
+                  <div className="mt-4 inline-flex items-center gap-2 font-[family-name:var(--font-mono)] text-xs font-semibold text-[#00E5FF]">
+                    <span>View {sw.name} Capabilities</span>
+                    <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
+                  </div>
                 </Link>
               ))}
             </div>
@@ -166,428 +281,171 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 2. ENGAGEMENT MODELS FRONT & CENTER (#FFFFFF) */}
-      <section className="border-b border-[#E2E8F0] bg-white py-16 sm:py-20">
+      {/* 4. WHY ARKA? & ENGAGEMENT MODELS (White Band — Sharp Structural Borders) */}
+      <section className="border-b-2 border-[#0F172A] bg-white py-16 sm:py-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="flex flex-wrap items-end justify-between gap-6">
-            <div className="max-w-2xl">
-              <p className="font-[family-name:var(--font-mono)] text-xs font-semibold tracking-[0.16em] text-[#1D5BD6] uppercase">
-                Flexible Engineering Engagement
-              </p>
-              <h2 className="mt-2 font-[family-name:var(--font-display)] text-3xl font-bold tracking-tight text-[#0F172A] sm:text-4xl">
-                Three Ways to Deploy Arka Engineering Capacity
-              </h2>
-            </div>
-            <Link
-              href="/rfq"
-              className="inline-flex min-h-[44px] items-center gap-2 rounded-full border border-[#E2E8F0] px-5 text-xs font-semibold text-[#0F172A] hover:border-[#0F2942] hover:text-[#0F2942]"
-            >
-              <span>Request Custom Quote</span>
-              <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
-            </Link>
+          <div className="max-w-2xl">
+            <p className="font-[family-name:var(--font-mono)] text-xs font-bold tracking-[0.16em] text-[#003442] uppercase">
+              Why ARKA?
+            </p>
+            <h2 className="mt-2 font-[family-name:var(--font-display)] text-3xl font-semibold tracking-tight text-[#0F172A] sm:text-4xl">
+              Built Around Practical Plastic Engineering &amp; Tooling Feasibility.
+            </h2>
           </div>
 
-          <div className="mt-10 grid gap-6 lg:grid-cols-3">
-            {ENGAGEMENT_MODELS.map((model, idx) => (
+          <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+            {TRUST_PILLARS.map((pillar, index) => (
               <div
-                key={model.id}
-                className={`flex flex-col justify-between rounded-2xl border p-7 ${
-                  idx === 1
-                    ? 'border-[#0F2942] bg-[#F6F8FB] ring-1 ring-[#0F2942]'
-                    : 'border-[#E2E8F0] bg-[#F6F8FB]'
-                }`}
+                key={pillar.title}
+                className="border-2 border-[#0F172A] bg-white p-6"
               >
-                <div>
-                  <div className="flex items-center justify-between gap-2 font-[family-name:var(--font-mono)] text-[11px] font-semibold text-[#0F2942]">
-                    <span>{model.hours}</span>
-                    <span className="text-[#1D5BD6]">{model.sla}</span>
+                <p className="font-[family-name:var(--font-mono)] text-xs font-bold text-[#003442]">
+                  0{index + 1}
+                </p>
+                <h3 className="mt-2 font-[family-name:var(--font-display)] text-lg font-semibold text-[#0F172A]">
+                  {pillar.title}
+                </h3>
+                <p className="mt-2 text-sm leading-[1.7] text-[#334155]">{pillar.desc}</p>
+              </div>
+            ))}
+          </div>
+
+          {/* Engagement Models */}
+          <div className="mt-16 border-t-2 border-[#0F172A] pt-14">
+            <div className="flex flex-wrap items-end justify-between gap-6">
+              <div className="max-w-2xl">
+                <p className="font-[family-name:var(--font-mono)] text-xs font-bold tracking-[0.16em] text-[#003442] uppercase">
+                  Our Engagement Models
+                </p>
+                <h2 className="mt-2 font-[family-name:var(--font-display)] text-3xl font-semibold tracking-tight text-[#0F172A] sm:text-4xl">
+                  Flexible Support From Paid Pilots to Long-Term Partnerships.
+                </h2>
+              </div>
+              <Link
+                href="/rfq"
+                className="inline-flex min-h-[44px] items-center gap-2 bg-[#000000] px-6 text-sm font-semibold text-white transition-colors hover:bg-[#003442]"
+              >
+                <span>Discuss Your Scope</span>
+                <ArrowRight className="h-4 w-4" aria-hidden="true" />
+              </Link>
+            </div>
+
+            <div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-5">
+              {ENGAGEMENT_MODELS.map((model) => (
+                <div
+                  key={model.id}
+                  className="flex flex-col justify-between border-2 border-[#0F172A] bg-[#F8FAFC] p-5"
+                >
+                  <div>
+                    <p className="font-[family-name:var(--font-mono)] text-[11px] font-bold text-[#003442] uppercase">
+                      {model.sla}
+                    </p>
+                    <h3 className="mt-2 font-[family-name:var(--font-display)] text-base font-semibold text-[#0F172A]">
+                      {model.title}
+                    </h3>
+                    <p className="mt-2 text-xs leading-[1.65] text-[#334155]">{model.desc}</p>
                   </div>
-                  <h3 className="mt-2.5 font-[family-name:var(--font-display)] text-xl font-bold text-[#0F172A]">
-                    {model.title}
-                  </h3>
-                  <p className="mt-1 font-[family-name:var(--font-display)] text-sm font-bold text-[#0F2942]">
+                  <p className="mt-4 border-t border-[#CBD5E1] pt-3 font-[family-name:var(--font-mono)] text-[11px] font-semibold text-[#003442]">
                     {model.pricing}
                   </p>
-                  <p className="mt-3 text-sm leading-relaxed text-[#475569]">{model.desc}</p>
                 </div>
+              ))}
+            </div>
+          </div>
+        </div>
+      </section>
 
-                <div className="mt-6 border-t border-[#E2E8F0] pt-4">
-                  <Link
-                    href={`/rfq?engagement=${model.id}`}
-                    className={`inline-flex min-h-[44px] w-full items-center justify-center gap-2 rounded-full px-5 text-xs font-semibold transition-colors ${
-                      idx === 1
-                        ? 'bg-[#1D5BD6] text-white hover:bg-[#1648AD]'
-                        : 'border border-[#0F2942] bg-white text-[#0F2942] hover:bg-[#0F2942] hover:text-white'
-                    }`}
+      {/* 5. INDUSTRIES & TARGET MARKETS + COMMITMENT (Light Slate Band) */}
+      <section className="bg-[#F1F5F9] py-16 sm:py-20">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div className="grid gap-12 lg:grid-cols-12">
+            {/* Industries We Aim to Support */}
+            <div className="space-y-6 lg:col-span-7">
+              <div>
+                <p className="font-[family-name:var(--font-mono)] text-xs font-bold tracking-[0.16em] text-[#003442] uppercase">
+                  Industries We Aim to Support
+                </p>
+                <h2 className="mt-2 font-[family-name:var(--font-display)] text-3xl font-semibold tracking-tight text-[#0F172A]">
+                  Designed for Product Manufacturers &amp; Injection Moulders.
+                </h2>
+              </div>
+
+              <div className="grid gap-4 sm:grid-cols-2">
+                {INDUSTRY_SECTORS.map((sector) => (
+                  <div
+                    key={sector.name}
+                    className="border-2 border-[#0F172A] bg-white p-5"
                   >
-                    <span>Start {model.title}</span>
-                    <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
+                    <div className="flex items-center gap-2 font-[family-name:var(--font-mono)] text-[11px] font-bold text-[#003442] uppercase">
+                      <Layers className="h-3.5 w-3.5" aria-hidden="true" />
+                      <span>{sector.count}</span>
+                    </div>
+                    <h3 className="mt-2 font-[family-name:var(--font-display)] text-base font-semibold text-[#0F172A]">
+                      {sector.name}
+                    </h3>
+                    <p className="mt-1.5 text-xs leading-[1.6] text-[#334155]">{sector.focus}</p>
+                  </div>
+                ))}
+              </div>
+            </div>
+
+            {/* Target Markets & Our Commitment */}
+            <div className="space-y-6 lg:col-span-5">
+              <div>
+                <p className="flex items-center gap-2 font-[family-name:var(--font-mono)] text-xs font-bold tracking-[0.16em] text-[#003442] uppercase">
+                  <Globe2 className="h-4 w-4" aria-hidden="true" />
+                  <span>Our Target Markets</span>
+                </p>
+                <h2 className="mt-2 font-[family-name:var(--font-display)] text-3xl font-semibold tracking-tight text-[#0F172A]">
+                  India · USA · United Kingdom · UAE
+                </h2>
+              </div>
+
+              <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-1">
+                {TARGET_MARKETS.map((market) => (
+                  <Link
+                    key={market.name}
+                    href={market.href}
+                    className="flex items-center justify-between border-2 border-[#0F172A] bg-white px-5 py-4 transition-colors hover:bg-[#003442] hover:text-white group"
+                  >
+                    <div>
+                      <p className="font-[family-name:var(--font-display)] text-base font-semibold">
+                        {market.name}
+                      </p>
+                      <p className="mt-0.5 text-xs text-[#475569] group-hover:text-[#CBD5E1]">
+                        {market.detail}
+                      </p>
+                    </div>
+                    <ArrowRight
+                      className="h-4 w-4 shrink-0 text-[#003442] group-hover:text-[#BDFF00]"
+                      aria-hidden="true"
+                    />
+                  </Link>
+                ))}
+              </div>
+
+              <div className="border-2 border-[#003442] bg-[#003442] p-6 text-white">
+                <p className="flex items-center gap-2 font-[family-name:var(--font-mono)] text-xs font-bold text-[#BDFF00] uppercase">
+                  <ShieldCheck className="h-4 w-4" aria-hidden="true" />
+                  <span>Our Commitment</span>
+                </p>
+                <p className="mt-2 text-sm leading-[1.7] text-[#E2E8F0]">
+                  We aim to become a trusted engineering partner by delivering practical,
+                  manufacturable and cost-effective product design solutions.
+                </p>
+                <p className="mt-3 border-t border-white/15 pt-3 text-xs leading-relaxed text-[#CBD5E1]">
+                  {ARKA_BRAND.engagementNote}
+                </p>
+                <div className="mt-5">
+                  <Link
+                    href="/rfq"
+                    className="inline-flex min-h-[44px] w-full items-center justify-center gap-2 bg-[#BDFF00] px-5 text-sm font-bold text-[#000000] transition-colors hover:bg-white"
+                  >
+                    <span>Start With a Paid Pilot or DFM Review</span>
+                    <ArrowRight className="h-4 w-4" aria-hidden="true" />
                   </Link>
                 </div>
               </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* 3. GLOBAL ENGINEERING DELIVERY (#F6F8FB) */}
-      <section className="border-b border-[#E2E8F0] bg-[#F6F8FB] py-16 sm:py-20">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="max-w-3xl">
-            <p className="font-[family-name:var(--font-mono)] text-xs font-semibold tracking-[0.16em] text-[#0F2942] uppercase">
-              Global Engineering Collaboration
-            </p>
-            <h2 className="mt-2 font-[family-name:var(--font-display)] text-3xl font-bold tracking-tight text-[#0F172A] sm:text-4xl">
-              Seamless Time-Zone Alignment &amp; Regional Standards
-            </h2>
-            <p className="mt-3 text-sm leading-relaxed text-[#475569] sm:text-base">
-              Daily engineering reviews across North American morning (EST/PST) and European
-              business hours (CET/GMT)—with local engineering liaison available for plant walkdowns,
-              3D laser scanning, and prototype trials.
-            </p>
-          </div>
-
-          <div className="mt-10 grid gap-6 lg:grid-cols-2">
-            <div className="flex flex-col justify-between rounded-2xl border border-[#E2E8F0] bg-white p-7">
-              <div>
-                <div className="flex items-center justify-between gap-3">
-                  <span className="inline-flex items-center gap-2 font-[family-name:var(--font-mono)] text-xs font-bold text-[#0F2942] uppercase">
-                    <Globe2 className="h-4 w-4 text-[#1D5BD6]" aria-hidden="true" />
-                    <span>{REGIONAL_DESKS.usa.region}</span>
-                  </span>
-                  <span className="rounded-full border border-[#E2E8F0] bg-[#F6F8FB] px-3 py-1 font-[family-name:var(--font-mono)] text-[11px] font-semibold text-[#0F2942]">
-                    {REGIONAL_DESKS.usa.currency}
-                  </span>
-                </div>
-                <p className="mt-3 font-[family-name:var(--font-mono)] text-xs text-[#475569]">
-                  Standards: {REGIONAL_DESKS.usa.standards}
-                </p>
-                <p className="mt-1.5 flex items-center gap-1.5 text-xs font-semibold text-[#0F172A]">
-                  <Clock className="h-3.5 w-3.5 text-[#1D5BD6]" aria-hidden="true" />
-                  <span>{REGIONAL_DESKS.usa.overlapWindow}</span>
-                </p>
-                <ul className="mt-4 space-y-2 text-sm text-[#0F172A]">
-                  {REGIONAL_DESKS.usa.partnerCapabilities.map((item) => (
-                    <li key={item} className="flex items-start gap-2">
-                      <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#0F2942]" aria-hidden="true" />
-                      <span>{item}</span>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-              <div className="mt-6 border-t border-[#E2E8F0] pt-4">
-                <Link
-                  href="/usa"
-                  className="inline-flex min-h-[44px] items-center gap-2 rounded-full bg-[#0F2942] px-5 text-xs font-semibold text-white hover:bg-[#0B192C]"
-                >
-                  <span>Explore USA Desk &amp; Partners</span>
-                  <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
-                </Link>
-              </div>
-            </div>
-
-            <div className="flex flex-col justify-between rounded-2xl border border-[#E2E8F0] bg-white p-7">
-              <div>
-                <div className="flex items-center justify-between gap-3">
-                  <span className="inline-flex items-center gap-2 font-[family-name:var(--font-mono)] text-xs font-bold text-[#0F2942] uppercase">
-                    <Globe2 className="h-4 w-4 text-[#1D5BD6]" aria-hidden="true" />
-                    <span>{REGIONAL_DESKS.europe.region}</span>
-                  </span>
-                  <span className="rounded-full border border-[#E2E8F0] bg-[#F6F8FB] px-3 py-1 font-[family-name:var(--font-mono)] text-[11px] font-semibold text-[#0F2942]">
-                    {REGIONAL_DESKS.europe.currency}
-                  </span>
-                </div>
-                <p className="mt-3 font-[family-name:var(--font-mono)] text-xs text-[#475569]">
-                  Standards: {REGIONAL_DESKS.europe.standards}
-                </p>
-                <p className="mt-1.5 flex items-center gap-1.5 text-xs font-semibold text-[#0F172A]">
-                  <Clock className="h-3.5 w-3.5 text-[#1D5BD6]" aria-hidden="true" />
-                  <span>{REGIONAL_DESKS.europe.overlapWindow}</span>
-                </p>
-                <ul className="mt-4 space-y-2 text-sm text-[#0F172A]">
-                  {REGIONAL_DESKS.europe.partnerCapabilities.map((item) => (
-                    <li key={item} className="flex items-start gap-2">
-                      <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#0F2942]" aria-hidden="true" />
-                      <span>{item}</span>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-              <div className="mt-6 border-t border-[#E2E8F0] pt-4">
-                <Link
-                  href="/europe"
-                  className="inline-flex min-h-[44px] items-center gap-2 rounded-full bg-[#0F2942] px-5 text-xs font-semibold text-white hover:bg-[#0B192C]"
-                >
-                  <span>Explore Europe Desk &amp; Partners</span>
-                  <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
-                </Link>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* 4. 4-PILLAR ENGINEERING CAPABILITIES (#FFFFFF) */}
-      <section id="capabilities" className="bg-white py-16 sm:py-24">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="flex flex-wrap items-end justify-between gap-6">
-            <div className="max-w-2xl">
-              <p className="font-[family-name:var(--font-mono)] text-xs font-semibold tracking-[0.16em] text-[#1D5BD6] uppercase">
-                Four Engineering Pillars
-              </p>
-              <h2 className="mt-2 font-[family-name:var(--font-display)] text-3xl font-bold tracking-tight text-[#0F172A] sm:text-4xl">
-                Twelve Specialized CAD, Plastic &amp; Sheet Metal, and FEA Capabilities
-              </h2>
-            </div>
-            <Link
-              href="/services"
-              className="inline-flex min-h-[44px] items-center gap-2 rounded-full border border-[#E2E8F0] px-5 text-sm font-semibold text-[#0F172A] transition-colors hover:border-[#0F2942] hover:text-[#0F2942]"
-            >
-              <span>Full Capabilities Matrix</span>
-              <ArrowRight className="h-4 w-4" aria-hidden="true" />
-            </Link>
-          </div>
-
-          <div className="mt-12 space-y-12">
-            {SERVICE_GROUPS.map((group) => {
-              const items = ARKA_SERVICES.filter((s) => s.group === group);
-              return (
-                <div key={group} className="space-y-5">
-                  <div className="flex items-center gap-3 border-b border-[#E2E8F0] pb-3">
-                    <Wrench className="h-4 w-4 text-[#1D5BD6]" aria-hidden="true" />
-                    <h3 className="font-[family-name:var(--font-display)] text-lg font-bold text-[#0F172A]">
-                      {group}
-                    </h3>
-                  </div>
-
-                  <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
-                    {items.map((service) => (
-                      <Link
-                        key={service.slug}
-                        href={`/services/${service.slug}`}
-                        className="group flex flex-col justify-between rounded-2xl border border-[#E2E8F0] bg-[#F6F8FB] p-6 transition-colors hover:border-[#0F2942] hover:bg-white"
-                      >
-                        <div>
-                          <div className="flex items-center justify-between gap-2 font-[family-name:var(--font-mono)] text-[11px] text-[#475569]">
-                            <span>{service.turnaround}</span>
-                            <span className="font-semibold text-[#0F2942]">{service.startingAnchor}</span>
-                          </div>
-                          <h4 className="mt-2 font-[family-name:var(--font-display)] text-lg font-bold text-[#0F172A] group-hover:text-[#0F2942]">
-                            {service.title}
-                          </h4>
-                          <p className="mt-2 text-sm leading-relaxed text-[#475569]">
-                            {service.shortDesc}
-                          </p>
-                        </div>
-
-                        <div className="mt-5 flex items-center justify-between border-t border-[#E2E8F0] pt-3 text-xs font-semibold text-[#1D5BD6]">
-                          <span>{service.standards[0]}</span>
-                          <span className="inline-flex items-center gap-1 text-[#0F2942]">
-                            Specs &amp; Deliverables
-                            <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-1" aria-hidden="true" />
-                          </span>
-                        </div>
-                      </Link>
-                    ))}
-                  </div>
-                </div>
-              );
-            })}
-          </div>
-        </div>
-      </section>
-
-      {/* 5. ENGINEERING PROOF, CASE STUDIES (#F6F8FB) & DARK QA BAND (#0B192C) */}
-      <section className="border-t border-[#E2E8F0] bg-[#F6F8FB] py-16 sm:py-24">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="flex flex-wrap items-end justify-between gap-6">
-            <div className="max-w-2xl">
-              <p className="font-[family-name:var(--font-mono)] text-xs font-semibold tracking-[0.16em] text-[#1D5BD6] uppercase">
-                Engineering Proof
-              </p>
-              <h2 className="mt-2 font-[family-name:var(--font-display)] text-3xl font-bold tracking-tight text-[#0F172A] sm:text-4xl">
-                Representative Case Studies &amp; Sector Coverage
-              </h2>
-            </div>
-            <Link
-              href="/work"
-              className="inline-flex min-h-[44px] items-center gap-2 rounded-full bg-[#0F2942] px-5 text-sm font-semibold text-white hover:bg-[#0B192C]"
-            >
-              <span>Explore All Case Studies</span>
-              <ArrowRight className="h-4 w-4" aria-hidden="true" />
-            </Link>
-          </div>
-
-          <div className="mt-10 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-            {WORK_CASE_STUDIES.slice(0, 6).map((study) => (
-              <article
-                key={study.id}
-                className="flex flex-col overflow-hidden rounded-2xl border border-[#E2E8F0] bg-white"
-              >
-                <div className="relative aspect-[3/2] w-full bg-[#0B192C]">
-                  <Image
-                    src={study.imageSrc}
-                    alt={study.imageAlt}
-                    fill
-                    sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
-                    className="object-cover"
-                  />
-                </div>
-                <div className="flex flex-1 flex-col justify-between p-6">
-                  <div>
-                    <div className="flex flex-wrap items-center justify-between gap-2 font-[family-name:var(--font-mono)] text-[11px] text-[#475569]">
-                      <span>{study.region}</span>
-                      <span className="font-semibold text-[#0F2942]">{study.cadPlatform}</span>
-                    </div>
-                    <h3 className="mt-2 font-[family-name:var(--font-display)] text-lg font-bold text-[#0F172A]">
-                      {study.title}
-                    </h3>
-                    <p className="mt-2 text-xs leading-relaxed text-[#475569]">{study.summary}</p>
-                  </div>
-
-                  <div className="mt-4 space-y-1.5 border-t border-[#E2E8F0] pt-3 text-xs">
-                    <p className="text-[#0F172A]">
-                      <strong className="font-semibold">Outcome:</strong> {study.outcomeMetric}
-                    </p>
-                    <p className="font-[family-name:var(--font-mono)] text-[11px] text-[#475569]">
-                      Standard: {study.standard}
-                    </p>
-                  </div>
-                </div>
-              </article>
-            ))}
-          </div>
-
-          {/* 8 Industry Sectors & 5 Drawing Standards */}
-          <div className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-            {INDUSTRY_SECTORS.map((sector) => (
-              <div
-                key={sector.name}
-                className="rounded-xl border border-[#E2E8F0] bg-white p-5"
-              >
-                <p className="font-[family-name:var(--font-mono)] text-[11px] font-semibold text-[#1D5BD6]">
-                  {sector.count}
-                </p>
-                <h3 className="mt-1 font-[family-name:var(--font-display)] text-base font-bold text-[#0F172A]">
-                  {sector.name}
-                </h3>
-                <p className="mt-1.5 text-xs leading-relaxed text-[#475569]">{sector.focus}</p>
-              </div>
-            ))}
-          </div>
-
-          <div className="mt-8 grid gap-3 rounded-2xl border border-[#E2E8F0] bg-white p-5 sm:grid-cols-2 lg:grid-cols-5">
-            {DRAWING_STANDARDS.map((std) => (
-              <div key={std.code} className="border-l-2 border-[#1D5BD6] pl-3">
-                <p className="font-[family-name:var(--font-mono)] text-xs font-bold text-[#0F172A]">
-                  {std.code}
-                </p>
-                <p className="text-[11px] font-semibold text-[#0F2942]">{std.region}</p>
-                <p className="mt-0.5 text-[11px] text-[#475569]">{std.detail}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* DARK PRECISION QA & STANDARDS BAND (#0B192C) */}
-      <section className="bg-[#0B192C] py-16 text-white sm:py-24">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="grid gap-12 lg:grid-cols-12 lg:items-center">
-            <div className="space-y-4 lg:col-span-6">
-              <p className="font-[family-name:var(--font-mono)] text-xs font-semibold tracking-[0.16em] text-[#93C5FD] uppercase">
-                Two-Engineer QA Discipline
-              </p>
-              <h2 className="font-[family-name:var(--font-display)] text-3xl font-bold tracking-tight text-white sm:text-4xl">
-                Built Around How Senior Manufacturing Engineers Inspect Drawings
-              </h2>
-              <p className="text-sm leading-relaxed text-[#CBD5E1] sm:text-base">
-                Offshore engineering fails when assumptions go undocumented or prints skip
-                independent tolerance checks. Arka pairs an upfront query sheet with a mandatory
-                second-engineer audit before release.
-              </p>
-            </div>
-            <div className="lg:col-span-6">
-              <CadBlueprintGrid />
-            </div>
-          </div>
-
-          <div className="mt-12 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
-            {TRUST_PILLARS.map((pillar, idx) => (
-              <div
-                key={pillar.title}
-                className="rounded-2xl border border-white/10 bg-[#11223A] p-6"
-              >
-                <p className="font-[family-name:var(--font-mono)] text-xs font-bold text-[#93C5FD]">
-                  0{idx + 1} / ARKA QA STANDARD
-                </p>
-                <h3 className="mt-2 font-[family-name:var(--font-display)] text-lg font-bold text-white">
-                  {pillar.title}
-                </h3>
-                <p className="mt-2 text-sm leading-relaxed text-[#CBD5E1]">{pillar.desc}</p>
-              </div>
-            ))}
-          </div>
-
-          <div className="mt-12 grid gap-6 border-t border-white/10 pt-10 md:grid-cols-3">
-            {ENGINEERING_INSIGHTS.map((insight) => (
-              <article
-                key={insight.title}
-                className="rounded-2xl border border-white/10 bg-[#11223A] p-6"
-              >
-                <span className="inline-flex items-center gap-1.5 font-[family-name:var(--font-mono)] text-[11px] font-semibold text-[#93C5FD] uppercase">
-                  <Layers className="h-3.5 w-3.5" aria-hidden="true" />
-                  <span>{insight.tag}</span>
-                </span>
-                <h3 className="mt-2 font-[family-name:var(--font-display)] text-base font-bold text-white">
-                  {insight.title}
-                </h3>
-                <p className="mt-2 text-xs leading-relaxed text-[#CBD5E1]">{insight.summary}</p>
-              </article>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* 6. INLINE NDA CAD RFQ WORKSPACE (#FFFFFF) */}
-      <section id="rfq" className="border-t border-[#E2E8F0] bg-white py-16 sm:py-24">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="grid gap-10 lg:grid-cols-12 lg:items-start">
-            <div className="space-y-5 lg:col-span-4">
-              <div className="inline-flex items-center gap-2 rounded-full border border-[#E2E8F0] bg-[#F6F8FB] px-3.5 py-1.5 font-[family-name:var(--font-mono)] text-[11px] font-semibold text-[#0F2942]">
-                <Lock className="h-3.5 w-3.5 text-[#1D5BD6]" aria-hidden="true" />
-                <span>NDA-PROTECTED INTAKE</span>
-              </div>
-              <h2 className="font-[family-name:var(--font-display)] text-3xl font-bold tracking-tight text-[#0F172A] sm:text-4xl">
-                Upload CAD Files or Request an Itemised Quote
-              </h2>
-              <p className="text-sm leading-relaxed text-[#475569]">
-                Attach native `.SLDPRT`, `.STEP`, `.IGES`, `.DWG`, `.DXF`, or `.PDF` drawings under
-                Mutual NDA protection. Our engineering desk responds within{' '}
-                <strong className="text-[#0F172A]">15 minutes</strong> during overlap hours.
-              </p>
-
-              <div className="space-y-3 rounded-2xl border border-[#E2E8F0] bg-[#F6F8FB] p-5 text-xs text-[#475569]">
-                <p className="flex items-center gap-2 font-semibold text-[#0F172A]">
-                  <ShieldCheck className="h-4 w-4 text-[#1D5BD6]" aria-hidden="true" />
-                  <span>Direct Engineering Desk</span>
-                </p>
-                <p>{ARKA_BRAND.leadershipRole}</p>
-                <p>
-                  <a href={`mailto:${ARKA_BRAND.email}`} className="font-semibold text-[#0F2942] hover:underline">
-                    {ARKA_BRAND.email}
-                  </a>
-                </p>
-                <p>
-                  <a href={`tel:${ARKA_BRAND.phoneE164}`} className="font-semibold text-[#0F172A] hover:text-[#1D5BD6]">
-                    {ARKA_BRAND.phoneDisplay}
-                  </a>
-                </p>
-              </div>
-            </div>
-
-            <div className="lg:col-span-8">
-              <NdaCadRfqForm />
             </div>
           </div>
         </div>

@@ -4,33 +4,34 @@ import { ArrowRight, CheckCircle2, Wrench } from 'lucide-react';
 import { ARKA_SERVICES, DRAWING_STANDARDS, type ServiceGroup } from '@/lib/arka-data';
 
 export const metadata: Metadata = {
-  title: 'Mechanical Engineering & CAD Services | Arka Engineering Solutions',
+  title: 'Plastic Product Design, Injection Moulding DFM & CAD Services | Arka Engineering Solutions',
   description:
-    'Explore all 12 mechanical CAD drafting, machine/SPM design, DFM/DFA, Ansys FEA/CFD, sheet-metal DXF, structural steel, and dedicated engineering services.',
+    'Explore Arka Engineering Solutions core services: Plastic Component Design, Injection Moulding DFM, Product Design & Development, and Engineering Documentation in SolidWorks & Siemens NX.',
 };
 
 const SERVICE_GROUPS: readonly ServiceGroup[] = [
-  'Design & Drafting',
-  'Simulation & Conversion',
-  'Manufacturing Support',
-  'Automation & Teams',
+  'Plastic Component Design',
+  'Injection Moulding DFM',
+  'Product Design & Development',
+  'Engineering Documentation',
 ];
 
 export default function ServicesIndexPage() {
   return (
     <>
-      <section className="bg-[#0B192C] pt-14 pb-16 text-white sm:pt-20">
+      <section className="border-b-4 border-[#BDFF00] bg-[#003442] pt-14 pb-16 text-white sm:pt-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl space-y-4">
-            <p className="font-[family-name:var(--font-mono)] text-xs font-semibold tracking-[0.16em] text-[#93C5FD] uppercase">
-              Full-Spectrum Engineering Catalogue
+            <p className="font-[family-name:var(--font-mono)] text-xs font-semibold tracking-[0.16em] text-[#BDFF00] uppercase">
+              Core Capabilities · SolidWorks &amp; Siemens NX
             </p>
-            <h1 className="font-[family-name:var(--font-display)] text-4xl font-extrabold tracking-tight text-white sm:text-5xl">
-              Mechanical Design, Simulation &amp; Manufacturing Services
+            <h1 className="font-[family-name:var(--font-display)] text-4xl font-semibold tracking-tight text-white sm:text-5xl">
+              Plastic Product Design, DFM &amp; Engineering Documentation
             </h1>
-            <p className="text-base leading-relaxed text-[#CBD5E1]">
-              Every capability includes upfront query-sheet verification, native CAD delivery in
-              your templates, and an independent second-engineer tolerance audit.
+            <p className="text-base leading-relaxed text-[#E2E8F0]">
+              Practical plastic component engineering and injection moulding DFM support from
+              concept to manufacturing. Project-specific capabilities and deliverables are
+              confirmed before engagement.
             </p>
           </div>
         </div>

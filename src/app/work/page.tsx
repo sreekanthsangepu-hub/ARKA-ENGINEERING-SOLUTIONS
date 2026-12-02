@@ -2,29 +2,28 @@ import type { Metadata } from 'next';
 import Image from 'next/image';
 import Link from 'next/link';
 import { ArrowRight, CheckCircle2 } from 'lucide-react';
-import { INDUSTRY_SECTORS, WORK_CASE_STUDIES } from '@/lib/arka-data';
+import { ARKA_BRAND, INDUSTRY_SECTORS, WORK_CASE_STUDIES } from '@/lib/arka-data';
 
 export const metadata: Metadata = {
-  title: 'Engineering Portfolio & Case Studies | Arka Engineering Solutions',
+  title: 'Demonstration Projects & Capabilities | Arka Engineering Solutions',
   description:
-    'Anonymized mechanical engineering case studies across gearboxes, medical DFM enclosures, SPM packaging lines, Ansys thermal/structural FEA, sheet-metal DXFs, and 5-axis CNC tooling.',
+    'Clearly identified demonstration projects illustrating plastic component design, injection moulding DFM, assembly modelling, and 2D engineering documentation.',
 };
 
 export default function WorkPortfolioPage() {
   return (
     <>
-      <section className="bg-[#0B192C] pt-14 pb-16 text-white sm:pt-20">
+      <section className="border-b-4 border-[#BDFF00] bg-[#003442] pt-14 pb-16 text-white sm:pt-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl space-y-4">
-            <p className="font-[family-name:var(--font-mono)] text-xs font-semibold tracking-[0.16em] text-[#93C5FD] uppercase">
-              Anonymized Under Mutual NDA · Native CAD &amp; FEA
+            <p className="font-[family-name:var(--font-mono)] text-xs font-semibold tracking-[0.16em] text-[#BDFF00] uppercase">
+              Clearly Identified Demonstration Projects
             </p>
-            <h1 className="font-[family-name:var(--font-display)] text-4xl font-extrabold tracking-tight text-white sm:text-5xl">
-              Delivered Mechanical CAD, FEA &amp; Manufacturing Packages
+            <h1 className="font-[family-name:var(--font-display)] text-4xl font-semibold tracking-tight text-white sm:text-5xl">
+              Plastic Product Design &amp; DFM Demonstration Samples
             </h1>
-            <p className="text-base leading-relaxed text-[#CBD5E1]">
-              Every representative study documents the exact client inputs, native CAD deliverables,
-              drawing standards, and measurable shop-floor outcome.
+            <p className="text-base leading-relaxed text-[#E2E8F0]">
+              {ARKA_BRAND.engagementNote}
             </p>
           </div>
         </div>
