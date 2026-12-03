@@ -33,17 +33,17 @@ export const metadata: Metadata = {
     template: '%s | Arka Engineering Solutions',
   },
   description:
-    'Outsource 3D parametric CAD modelling, plastic & sheet metal design, GD&T production drawings, and Ansys FEA/CFD simulation inside SolidWorks, Inventor, Creo, NX, and AutoCAD under Mutual NDA.',
+    'Mechanical engineering & CAD outsourcing from Hyderabad, India: plastic component design, injection moulding DFM, product development, and 2D/BOM documentation in SolidWorks & Siemens NX under Mutual NDA.',
   keywords: [
     'CAD outsourcing',
     'mechanical design outsourcing',
-    '3D CAD modelling services',
-    'plastic and sheet metal design',
-    'GD&T manufacturing drawings',
+    'plastic product design',
+    'plastic component design',
+    'injection moulding DFM',
     'SolidWorks outsourcing',
-    'Ansys FEA CFD simulation',
+    'Siemens NX CAD',
     'CAD drafting company Hyderabad',
-    'offshore mechanical engineering USA Europe',
+    'engineering documentation GD&T BOM',
   ],
   alternates: {
     canonical: '/',
@@ -55,13 +55,13 @@ export const metadata: Metadata = {
     siteName: ARKA_BRAND.name,
     title: 'Arka Engineering Solutions | Mechanical Design & CAD Outsourcing',
     description:
-      'Native SolidWorks, Inventor, Creo, Siemens NX, AutoCAD & Ansys FEA/CFD outsourcing backed by Assigned USA & European On-Ground Partners.',
+      'Plastic component design, injection moulding DFM, and manufacturing-ready 2D/BOM documentation in SolidWorks & Siemens NX under Mutual NDA.',
     images: [
       {
-        url: '/images/hero-gearbox-cad.jpg',
-        width: 1200,
-        height: 630,
-        alt: 'Arka Engineering Solutions — Precision Mechanical Design & CAD Outsourcing',
+        url: '/images/arka-hero-poster.jpg',
+        width: 1376,
+        height: 768,
+        alt: 'Arka Engineering Solutions — Plastic Product Design & CAD Outsourcing',
       },
     ],
   },
@@ -69,8 +69,8 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Arka Engineering Solutions | Mechanical Design & CAD Outsourcing',
     description:
-      'Native 3D CAD, plastic & sheet metal design, GD&T drawings, and Ansys FEA/CFD simulation under Mutual NDA.',
-    images: ['/images/hero-gearbox-cad.jpg'],
+      'Plastic component design, injection moulding DFM, and native SolidWorks & Siemens NX CAD delivery under Mutual NDA.',
+    images: ['/images/arka-hero-poster.jpg'],
   },
   robots: {
     index: true,

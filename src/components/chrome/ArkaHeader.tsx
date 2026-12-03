@@ -177,7 +177,7 @@ export function ArkaHeader() {
                 className="flex min-h-[44px] w-full cursor-pointer items-center justify-between rounded-md px-3 text-sm font-medium text-[#0F172A] hover:bg-[#F8FAFC]"
               >
                 <span className="inline-flex items-center gap-2">
-                  <Globe2 className="h-4 w-4 text-[#1D5BD6]" aria-hidden="true" />
+                  <Globe2 className="h-4 w-4 text-[#003442]" aria-hidden="true" />
                   <span>Global</span>
                 </span>
                 <ChevronDown
@@ -217,7 +217,7 @@ export function ArkaHeader() {
             <Link
               href="/rfq"
               onClick={() => setMobileOpen(false)}
-              className="mt-2 inline-flex min-h-[44px] items-center justify-center rounded-md bg-[#0A192F] px-5 text-sm font-semibold text-white hover:bg-[#1D5BD6]"
+              className="mt-2 inline-flex min-h-[44px] items-center justify-center bg-[#000000] px-5 text-sm font-semibold text-white transition-colors hover:bg-[#003442]"
             >
               Request Quotation
             </Link>
